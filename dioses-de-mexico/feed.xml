@@ -21,6 +21,18 @@
     </image>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
-    <!-- PREPARED Dec 1, 2026 — NOT SUBMITTED. No items yet: production is PAUSED by Edgar's order until the social catch-up completes. Items are appended here, part by part, once production runs. Submission rides the Podcasts Connect pass (parent lane; any 2FA demand = full stop). This feed belongs to this show ONLY — never add another show's episodes, and never add this show's parts to any other feed. -->
+    <!-- Items appended part by part once production runs. Parte 1 added Dec 1, 2026 under Edgar's one-episode exception to the production pause (Apple requires at least one episode before the show can publish). This feed belongs to this show ONLY — never add another show's episodes, and never add this show's parts to any other feed. -->
+    <item>
+      <title>Parte 1: En el principio era el silencio</title>
+      <description>Historias de los Dioses de México, parte primera. Antes del primer sol reinó el silencio: el vacío primordial y Ometéotl, el dios dual que se piensa a sí mismo en el Omeyocan. Un ciclo de obras al modo de las historias de Shakespeare, recogido de la Leyenda de los Soles (Códice Chimalpopoca) y de la erudición de León-Portilla y López Austin.</description>
+      <itunes:summary>Historias de los Dioses de México, parte primera. Antes del primer sol reinó el silencio: el vacío primordial y Ometéotl, el dios dual que se piensa a sí mismo en el Omeyocan. Un ciclo de obras al modo de las historias de Shakespeare, recogido de la Leyenda de los Soles (Códice Chimalpopoca) y de la erudición de León-Portilla y López Austin.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 22:27:00 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/1f839a60-5506-4c57-b4bf-cd359763b85b/ep-b07abaf3-97ef-4d57-b4b6-d079eb25c8ee.mp3" length="10584702" type="audio/mpeg"/>
+      <guid isPermaLink="false">ba58bdb5-029e-4edc-87a5-0217d36bc3f4</guid>
+      <itunes:duration>660</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
