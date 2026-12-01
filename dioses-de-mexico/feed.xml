@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Historias de los Dioses de México</title>
+    <link>https://de0la0cruz.github.io/apple-feeds/dioses-de-mexico/feed.xml</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/dioses-de-mexico/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Historias de los Dioses de México: un ciclo de obras al modo de las historias de Shakespeare — la historia de los dioses aztecas y mayas, los reyes, las ciudades, la conquista y la supervivencia, recogida de los códices y de la erudición moderna. La historia no contada de México, en español, dos partes al día, 188 partes.</description>
+    <language>es</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>Francois Demoiselle AGNG</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="History"/>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/dioses-de-mexico/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/dioses-de-mexico/cover.jpg</url>
+      <title>Historias de los Dioses de México</title>
+      <link>https://de0la0cruz.github.io/apple-feeds/dioses-de-mexico/feed.xml</link>
+    </image>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <!-- PREPARED Dec 1, 2026 — NOT SUBMITTED. No items yet: production is PAUSED by Edgar's order until the social catch-up completes. Items are appended here, part by part, once production runs. Submission rides the Podcasts Connect pass (parent lane; any 2FA demand = full stop). This feed belongs to this show ONLY — never add another show's episodes, and never add this show's parts to any other feed. -->
+  </channel>
+</rss>
