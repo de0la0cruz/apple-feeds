@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Curb, My New Celsius</title>
+    <link>https://open.spotify.com/show/4vcwnnG2V3TXvu6zE9MAsC</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/curb/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Curb, My New Celsius — the Paris Comedy of Edgar de la Cruz: episodes from his comedy series, from his writings only.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>Francois Demoiselle AGNG</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Comedy"/>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/curb/cover.jpg</url>
+      <title>Curb, My New Celsius</title>
+      <link>https://open.spotify.com/show/4vcwnnG2V3TXvu6zE9MAsC</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Curb, My New Celsius — Episode 2 — The Market Chase</title>
+      <description>Curb, My New Celsius — Episode 2, &#x27;The Market Chase.&#x27; The ring hunt follows the AirTag ping through a Paris street market: a ring hiding in brie, melon philosophy, cheese bought in self-defence, tulips entered into evidence — and an unbothered woman with a scarf and basket heading for the riverside bookstalls. Audio from the produced Episode 2 video; six British expat friends, one lost diamond ring.</description>
+      <itunes:summary>Curb, My New Celsius — Episode 2, &#x27;The Market Chase.&#x27; The ring hunt follows the AirTag ping through a Paris street market: a ring hiding in brie, melon philosophy, cheese bought in self-defence, tulips entered into evidence — and an unbothered woman with a scarf and basket heading for the riverside bookstalls. Audio from the produced Episode 2 video; six British expat friends, one lost diamond ring.</itunes:summary>
+      <pubDate>Mon, 30 Nov 2026 23:23:08 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/f0e22713-a69c-47a2-8dda-fa24cebe491b/ep-7595670e-4c8e-43d8-ab94-f806d0a03f34.mp3" length="2881684" type="audio/mpeg"/>
+      <guid isPermaLink="false">e1653dc5-a495-4268-b29d-2f88f9d98b39</guid>
+      <itunes:duration>171</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>EDGAREDUARDO</title>
+    <link>https://open.spotify.com/show/54NTj8b5RTg6QZBBKhJoaU</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/edgareduardo/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>EDGAREDUARDO — random readings from the writings of Edgar de la Cruz, no passage ever repeated.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>Francois Demoiselle AGNG</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Arts">
+      <itunes:category text="Books"/>
+    </itunes:category>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/edgareduardo/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/edgareduardo/cover.jpg</url>
+      <title>EDGAREDUARDO</title>
+      <link>https://open.spotify.com/show/54NTj8b5RTg6QZBBKhJoaU</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Rhizomic Connections: What Changes Elsewhere in the System</title>
+      <description>EDGAREDUARDO, Episode 1. Edgar reads a clip from his own CERG-R(ASe)LDLOMLAN writings — archive entry section eight, &#x27;Rhizomic connections: what changes elsewhere in the system?&#x27; — in his own voice, ironic and tired, at 1.64 speed. The center of in-attention; the lawful passage; my history gives me reason for my boundary, it does not give me possession of another person&#x27;s history; the Oil of Salvation; and the other person&#x27;s turn.</description>
+      <itunes:summary>EDGAREDUARDO, Episode 1. Edgar reads a clip from his own CERG-R(ASe)LDLOMLAN writings — archive entry section eight, &#x27;Rhizomic connections: what changes elsewhere in the system?&#x27; — in his own voice, ironic and tired, at 1.64 speed. The center of in-attention; the lawful passage; my history gives me reason for my boundary, it does not give me possession of another person&#x27;s history; the Oil of Salvation; and the other person&#x27;s turn.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 04:36:58 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/13ad4d87-cc04-44fb-aae9-92642ecc8851/ep-d452ae73-3303-481a-9ecc-7c92faeb2616.mp3" length="947405" type="audio/mpeg"/>
+      <guid isPermaLink="false">a753e0d6-3940-4853-8543-c5699fffb0e9</guid>
+      <itunes:duration>388</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
