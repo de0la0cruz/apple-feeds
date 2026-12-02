@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>La Femme Française</title>
+    <link>https://de0la0cruz.github.io/apple-feeds/la-femme-francaise/</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/la-femme-francaise/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>La Femme Française — real moments from Edgar de la Cruz’s life, read aloud in the voice of a French woman.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>Edgar de la Cruz</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Personal Journals"/>
+    </itunes:category>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/la-femme-francaise/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/la-femme-francaise/cover.jpg</url>
+      <title>La Femme Française</title>
+      <link>https://de0la0cruz.github.io/apple-feeds/la-femme-francaise/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Episode 1 — The Apple Support Call</title>
+      <description>Edgar de la Cruz’s December 2, 2026 call with Apple Support about a pending AirPods Max charge and a refund, read aloud in the voice of a French woman.</description>
+      <itunes:summary>Edgar de la Cruz’s December 2, 2026 call with Apple Support about a pending AirPods Max charge and a refund, read aloud in the voice of a French woman.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/la-femme-francaise/ep1.mp3" length="7623778" type="audio/mpeg"/>
+      <guid isPermaLink="false">la-femme-francaise-ep1-20261202</guid>
+      <itunes:duration>318</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
