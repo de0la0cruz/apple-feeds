@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0"><channel><title>What Is Atheology: 333 Rhizomes of a Philosophy</title><link>https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/</link><language>fr-FR</language><description>Edgar de la Cruz interroge l’athéologie à travers 333 rencontres avec les arts. Chaque essai se lit et s’écoute en français, avec une transcription anglaise intégrale.</description><itunes:author>Edgar de la Cruz</itunes:author><itunes:type>serial</itunes:type><itunes:explicit>true</itunes:explicit><atom:link href="https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/feed.xml" rel="self" type="application/rss+xml" /><itunes:image href="https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/cover.jpg" /><itunes:category text="Society &amp; Culture"><itunes:category text="Philosophy" /></itunes:category><itunes:owner><itunes:name>Edgar de la Cruz</itunes:name><itunes:email>de0la0cruz@gmail.com</itunes:email></itunes:owner><item><title>001 · Kanye West · La couture dans l’échantillon sonore</title><link>https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/001.html</link><description>001 · Kanye West · La couture dans l’échantillon sonore
+
+En transposant un échantillon vers l’aigu, Kanye West fait battre un vieux disque de soul à deux temps à la fois. J’entends la couture autant que la chanson.
+
+Photo: David Shankbone, Public domain, via Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg
+No endorsement by Kanye West or their estate is implied.
+
+Voix de synthèse Piper UPMC. Corpus de Jessica Durand et de Pierre Chauvin, UPMC / ISIR, CC BY-SA 4.0.
+https://github.com/marytts/upmc-pierre-data
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Transcription française : https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/001.fr.txt
+English companion transcript: https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/001.en.txt</description><guid isPermaLink="false">32b48772-7874-56dd-906c-62b985eb188d</guid><pubDate>Thu, 03 Dec 2026 21:35:04 +0000</pubDate><enclosure url="https://github.com/de0la0cruz/apple-feeds/releases/download/sapp0-333-french-volume-01/001-male-11b21fbaa647.mp3" length="2912402" type="audio/mpeg" /><itunes:episode>1</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:duration>243</itunes:duration><itunes:explicit>true</itunes:explicit><podcast:transcript url="https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/001.fr.txt" type="text/plain" language="fr" /><podcast:transcript url="https://de0la0cruz.github.io/apple-feeds/sapp0/sequence-fr/001.en.txt" type="text/plain" language="en" /></item></channel></rss>
