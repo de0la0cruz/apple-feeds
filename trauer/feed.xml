@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Trauer</title>
+    <link>https://open.spotify.com/show/3Sq7AeiPDwf46CjhDRpZCZ</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/trauer/feed.xml" rel="self" type="application/rss+xml" />
+    <description>How do you set the table after a loss? What changes when a child tells you their name? Edgar de la Cruz explores grief, longing, parenthood and trans experience in these short video aphorisms. The same synthetic voice reads each one in English and French over an image from his albums.
+
+Comment met-on la table après un deuil ? Que se passe-t-il quand un enfant nous confie son prénom ? Dans ces aphorismes en vidéo, Edgar de la Cruz interroge le manque, la vie de parent et l’expérience trans. Une même voix de synthèse lit chaque texte en anglais puis en français, sur une image tirée de ses albums.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>Edgar de la Cruz</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy" />
+    </itunes:category>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/trauer/cover.jpg" />
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/trauer/cover.jpg</url>
+      <title>Trauer</title>
+      <link>https://open.spotify.com/show/3Sq7AeiPDwf46CjhDRpZCZ</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Loose Button / Le bouton qui bouge</title>
+      <link>https://open.spotify.com/episode/6iQ06rMFmJpOY0qLy7kyIl</link>
+      <guid isPermaLink="false">fdc0f383-f122-508c-a48e-4acea313e01f</guid>
+      <description>There are evenings when being loved by many people does very little for the wish to be loved by one. Mend the loose button anyway. Tomorrow your coat will close against the wind. You may do this small kindness for the person who is lonely.
+
+Certains soirs, toute l'affection du monde change peu de choses au désir d'être aimé par une personne précise. Recouds quand même ce bouton. Demain, ton manteau fermera malgré le vent. Tu peux offrir ce petit soin à la personne qui se sent seule.
+
+Voix de synthèse · AI narration.</description>
+      <pubDate>Fri, 11 Dec 2026 09:31:29 -0500</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/trauer/episode00003.mp4" length="7507269" type="video/mp4" />
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://de0la0cruz.github.io/apple-feeds/trauer/episode00003.vtt" type="text/vtt" />
+    </item>
+    <item>
+      <title>A Name at Breakfast / Un prénom au petit déjeuner</title>
+      <link>https://open.spotify.com/episode/51ndD3CYglbugpt3qMlNzJ</link>
+      <guid isPermaLink="false">f1f30bb9-740a-5c4e-9b33-2e29309b735b</guid>
+      <description>A daughter tells her father her name over breakfast. He tries it once, hands her the jam and asks how she slept. Later she remembers the jam. A name has begun to feel like home when there is room in the sentence for something else.
+
+Au petit déjeuner, une fille dit son prénom à son père. Il le prononce, lui tend la confiture et lui demande si elle a bien dormi. Plus tard, elle se souvient de la confiture. Un prénom devient habitable quand la phrase peut enfin parler d'autre chose.
+
+Voix de synthèse · AI narration.</description>
+      <pubDate>Fri, 11 Dec 2026 09:20:43 -0500</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/trauer/episode00002.mp4" length="6403762" type="video/mp4" />
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://de0la0cruz.github.io/apple-feeds/trauer/episode00002.vtt" type="text/vtt" />
+    </item>
+    <item>
+      <title>The Second Cup / La deuxième tasse</title>
+      <link>https://open.spotify.com/episode/6xrnirM2YuWyFqtiPsMq1u</link>
+      <guid isPermaLink="false">f8e52bd0-02ec-5564-9c05-f0591b709d74</guid>
+      <description>For weeks, you set out two cups. One morning you set out one and feel disloyal. That evening, a friend drops by and you reach for the other. A cup can pass from one hand to another without anybody taking anybody’s place.
+
+Pendant des semaines, tu as sorti deux tasses. Un matin, tu en sors une seule et tu t’en veux. Le soir, quelqu’un passe et tu reprends la deuxième. Une tasse peut changer de mains sans que personne prenne la place de personne.
+
+Voix de synthèse · AI narration.</description>
+      <pubDate>Fri, 11 Dec 2026 09:20:43 -0500</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/trauer/episode00001.mp4" length="7522308" type="video/mp4" />
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://de0la0cruz.github.io/apple-feeds/trauer/episode00001.vtt" type="text/vtt" />
+    </item>
+  </channel>
+</rss>
