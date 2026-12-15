@@ -37,3 +37,9 @@ A video episode is an ordinary RSS `<item>` whose `<enclosure>` points at the **
 1. `curl -s <feed URL>` — well-formed XML, byte-identical to the local feed.xml.
 2. `curl -sI <enclosure URL>` — HTTP 200, `content-type: video/mp4`, `content-length` = the enclosure `length` in the feed = the served file's real byte size.
 3. Only then is the episode "in the feed." Platform availability is a separate, later claim, made only from the platform's own screens.
+
+## Deploy record — Dec 15, 2026, ~5:14 PM ET (Ingrid Solberg)
+
+- Deployed via GitHub Git Data API (gh CLI session) to `de0la0cruz/apple-feeds` gh-pages: commit **cb51297537bd3e610f96b825d18ee4e327e9250e** (parent 75965d3f, the Dioses pass-3 commit — chain intact, nothing overwritten). Blobs: feed.xml 9360ad05 (4,241 B), cover.jpg f01933f0 (221,823 B), edgar-as-a-person.mp4 fe4e38f8 (12,311,270 B), VIDEO-FEED.md 482e9cd9.
+- **Live validation, all passing:** feed URL returns HTTP 200, 4,241 B, **byte-identical** to the local feed.xml, well-formed. Enclosure HEAD: HTTP 200, `Content-Type: video/mp4`, `Content-Length: 12311270` — exactly the feed's declared length and the file's real size. Byte-range serving works (HTTP 206) and the first 1 KB served is byte-identical to the local media file. Cover serves at 221,823 B, image/jpeg.
+- Episode 1 is **in the feed**. Apple Podcasts Connect and Spotify states remain as staged above — nothing submitted, nothing claimed ingested.
