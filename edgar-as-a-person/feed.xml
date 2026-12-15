@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/">
+  <channel>
+    <title>Edgar as a Person</title>
+    <link>https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/feed.xml</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Edgar as a Person — a video podcast portrait. Chaucer narrates Edgar's own words in full: a father whose love is custody by means of care, a philosopher of Neopostmodernism, a man who walks, wonders, and carries love as a duty through time. Episodes are published as VIDEO (video/mp4 enclosures) under Edgar's Dec 15, 2026 ruling: podcast posting is video, carried by RSS — never silently replaced with audio.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>AntiGod NotGod</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture"/>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/cover.jpg</url>
+      <title>Edgar as a Person</title>
+      <link>https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/feed.xml</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <!-- VIDEO FEED (built Dec 15, 2026, Ingrid Solberg, feed lane — Edgar's order: "Change the tool"): this feed's episode enclosures are VIDEO files (type="video/mp4"), served from this same GitHub Pages tree. It stands BESIDE the audio feeds in this repo; no audio feed was changed. Served media for Episode 1 is the light encode (720x1280, 12,311,270 B); the 85 MB master (edgar-as-a-person-2026-11-28.mp4, 1080x1920) stays in ~/workspace/portrait-video/ — see VIDEO-FEED.md in this folder for the why and the how. Platform submission state (Apple Podcasts Connect / Spotify) is recorded in VIDEO-FEED.md; nothing is claimed ingested until a platform shows it. -->
+    <item>
+      <title>Edgar as a Person</title>
+      <description>Edgar Delacruz, born April 18, 1988 — an Aries sun with a Taurus root. The initiator who stays.
+
+Chaucer narrates Edgar's own words in full — his portrait, as a person: a father whose love is custody by means of care, a philosopher of Neopostmodernism, a man who walks, wonders, and carries love as a duty through time.
+
+Visual note: no photograph of Edgar from the era he asked for could be found in his libraries or socials, so the portrait is carried by Picasso's "Garçon à la pipe" (1905, Pink Period), animated speaking — a stand-in he chose himself.
+
+#EdgarDeLaCruz #Neopostmodernism #Custody #Care</description>
+      <itunes:summary>Edgar Delacruz, born April 18, 1988 — an Aries sun with a Taurus root. The initiator who stays.
+
+Chaucer narrates Edgar's own words in full — his portrait, as a person: a father whose love is custody by means of care, a philosopher of Neopostmodernism, a man who walks, wonders, and carries love as a duty through time.
+
+Visual note: no photograph of Edgar from the era he asked for could be found in his libraries or socials, so the portrait is carried by Picasso's "Garçon à la pipe" (1905, Pink Period), animated speaking — a stand-in he chose himself.
+
+#EdgarDeLaCruz #Neopostmodernism #Custody #Care</itunes:summary>
+      <pubDate>Sat, 28 Nov 2026 22:03:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/edgar-as-a-person.mp4" length="12311270" type="video/mp4"/>
+      <guid isPermaLink="false">edgar-as-a-person-episode-001</guid>
+      <itunes:duration>164</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/edgar-as-a-person/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
