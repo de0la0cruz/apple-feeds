@@ -13,6 +13,7 @@ Built Dec 16, 2026 (Vivienne Ashby, posting + podcast lane) under Edgar's restar
 ## Episodes
 
 - **Episode 12 — "The Wedding Van"** (produced Dec 15, 2026) — enclosure episode-12.mp4 is a feed encode (720×1280, 180.0 s, **16,704,652 B**) of the 1080×1920 master (64,847,361 B, kept in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size; a 59 MB blob was rejected Dec 15, 2026). Description = the episode's caption-full.txt verbatim. Seeded Dec 16, 2026 so the show stands with a real video episode; new daily episodes append as they are produced and posted.
+- **Episode 13 — "The Doors Open"** (produced and posted Dec 16, 2026) — enclosure episode-13.mp4 is a feed encode (720×1280, 180.0 s, **24,642,461 B**) of the 1080×1920 master (92,828,717 B). Description = the episode's caption-full.txt verbatim. Appended Dec 16, 2026 (commit f8452b22); live-validated (feed byte-identical; enclosure HTTP 200, video/mp4, Content-Length 24642461 = declared = real).
 
 ## Deploy record — Dec 16, 2026 (Vivienne Ashby)
 
