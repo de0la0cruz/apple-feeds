@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 13 — The Doors Open</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 13
+
+Edgar: The doors are opening. Positions, everyone. We are a welcoming committee that nobody requested.
+Francesca: Town hall report. One wedding concluded, forty guests emerging, and six Britons arranged on the steps like a rumour.
+Kyle: I have rehearsed casual. I am standing near a flag with the confidence of a man who belongs to the flag.
+Brittany: One does not block the steps, darling. A bride exits like weather. You admire it. You do not interview it.
+Eric: Friendly plan. We smile, we applaud softly, and nobody says the word ring within twenty metres of a registrar.
+Ivan: Every ceremony ends with a door. Ours has been closed for one full wedding. It owes us an answer.
+Edgar: There. The grey coat. Last out, unhurried, and carrying a velvet case like it is a library book.
+Francesca: He is not hiding it. He is displaying it. That is either innocence or theatre, and in Paris the tickets cost the same.
+Kyle: He waved at the driver. He tipped the attendant. Criminals in films never tip the attendant.
+Brittany: He is crossing to the café. A man who has stolen a ring does not stop for tea. A man keeping one safe might.
+Eric: We take the next table. Slowly. In café law, enthusiasm is a seating offence.
+Ivan: He has put the case on the table, beside the sugar. In Paris, that is either trust or a magic trick.
+Edgar: The ping agrees with the case. Steady, close, practically ordering a croissant.
+Francesca: Waiter protocol. We do not order until he has looked at us with intent. Looking without intent is just weather.
+Kyle: I ordered in my best French and have been brought a menu, a pen, and what appears to be a survey.
+Brittany: The grey coat is going inside to pay. The case is staying. Cases that stay are either safe or abandoned.
+Eric: Ivan is watching it. Ivan watches things the way cathedrals watch centuries. Nothing will move.
+Ivan: The case has not moved. But the ping has opinions. It is quieter here than it should be, for a thing that beeps.
+Edgar: Quieter. Or further. Francesca. Check the side door.
+Francesca: Side door report. A woman in a green scarf left two minutes ago, carrying her handbag like it weighs exactly one secret.
+Kyle: The green scarf. The laundry, the hotel, the van. That scarf has a better social life than the ring.
+Brittany: Then the case on this table is a decoy, and we have been guarding a very polite empty box with our dignity.
+Eric: He is coming back. He is picking up the case. He is smiling at us. He knows we are watching. He has always known.
+Ivan: A decoy is a message. He is telling us the hunt is a conversation, and we have been shouting.
+Edgar: The ping is moving. Away from this table, toward the river. It left with the scarf.
+Francesca: Trail report, revised. Grey coat one way, green scarf the other, and the ring has chosen the scarf.
+Kyle: I would like it noted that the decoy received better table service than we did.
+Brittany: Then we follow the scarf, darling. Admiringly, and never in front.
+Eric: The waiter has brought my survey back. Apparently I have ordered the plat du jour for a table of six in Lyon.
+Edgar: The coat kept the café, the scarf kept the ring, and the hunt now follows a green scarf toward the river.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 13
+
+Edgar: The doors are opening. Positions, everyone. We are a welcoming committee that nobody requested.
+Francesca: Town hall report. One wedding concluded, forty guests emerging, and six Britons arranged on the steps like a rumour.
+Kyle: I have rehearsed casual. I am standing near a flag with the confidence of a man who belongs to the flag.
+Brittany: One does not block the steps, darling. A bride exits like weather. You admire it. You do not interview it.
+Eric: Friendly plan. We smile, we applaud softly, and nobody says the word ring within twenty metres of a registrar.
+Ivan: Every ceremony ends with a door. Ours has been closed for one full wedding. It owes us an answer.
+Edgar: There. The grey coat. Last out, unhurried, and carrying a velvet case like it is a library book.
+Francesca: He is not hiding it. He is displaying it. That is either innocence or theatre, and in Paris the tickets cost the same.
+Kyle: He waved at the driver. He tipped the attendant. Criminals in films never tip the attendant.
+Brittany: He is crossing to the café. A man who has stolen a ring does not stop for tea. A man keeping one safe might.
+Eric: We take the next table. Slowly. In café law, enthusiasm is a seating offence.
+Ivan: He has put the case on the table, beside the sugar. In Paris, that is either trust or a magic trick.
+Edgar: The ping agrees with the case. Steady, close, practically ordering a croissant.
+Francesca: Waiter protocol. We do not order until he has looked at us with intent. Looking without intent is just weather.
+Kyle: I ordered in my best French and have been brought a menu, a pen, and what appears to be a survey.
+Brittany: The grey coat is going inside to pay. The case is staying. Cases that stay are either safe or abandoned.
+Eric: Ivan is watching it. Ivan watches things the way cathedrals watch centuries. Nothing will move.
+Ivan: The case has not moved. But the ping has opinions. It is quieter here than it should be, for a thing that beeps.
+Edgar: Quieter. Or further. Francesca. Check the side door.
+Francesca: Side door report. A woman in a green scarf left two minutes ago, carrying her handbag like it weighs exactly one secret.
+Kyle: The green scarf. The laundry, the hotel, the van. That scarf has a better social life than the ring.
+Brittany: Then the case on this table is a decoy, and we have been guarding a very polite empty box with our dignity.
+Eric: He is coming back. He is picking up the case. He is smiling at us. He knows we are watching. He has always known.
+Ivan: A decoy is a message. He is telling us the hunt is a conversation, and we have been shouting.
+Edgar: The ping is moving. Away from this table, toward the river. It left with the scarf.
+Francesca: Trail report, revised. Grey coat one way, green scarf the other, and the ring has chosen the scarf.
+Kyle: I would like it noted that the decoy received better table service than we did.
+Brittany: Then we follow the scarf, darling. Admiringly, and never in front.
+Eric: The waiter has brought my survey back. Apparently I have ordered the plat du jour for a table of six in Lyon.
+Edgar: The coat kept the café, the scarf kept the ring, and the hunt now follows a green scarf toward the river.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 13:05:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-13.mp4" length="24642461" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-013</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 12 — The Wedding Van</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 12
 
