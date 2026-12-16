@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/">
+  <channel>
+    <title>ENTROPY</title>
+    <link>https://de0la0cruz.github.io/apple-feeds/entropy/feed.xml</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/entropy/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>ENTROPY — Edgar de la Cruz's daily anime series: Entropy, in his torn cream hoodie, the seal already broken, against Order, perfect and vast, above a Detroit that rose. A new episode every day. Episodes are published as VIDEO (video/mp4 enclosures) under Edgar's Dec 15, 2026 ruling: podcast posting is video, carried by RSS — never silently replaced with audio.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>AntiGod NotGod</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="TV &amp; Film"/>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/entropy/cover-square.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/entropy/cover-square.jpg</url>
+      <title>ENTROPY</title>
+      <link>https://de0la0cruz.github.io/apple-feeds/entropy/feed.xml</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, center-cropped square (1488x1488) from the Episode 16 cover. Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
+    <item>
+      <title>ENTROPY — Episode 16 — The City Asks a Price</title>
+      <description>ENTROPY — Episode 16 — "The City Asks a Price." Dawn over Detroit, and the city that rose does not rise for free. Street by street, rooftop by rooftop, Detroit stood between Entropy and heaven — and now, its threads converging like an open hand, the city asks a price for standing there. Entropy, in his torn cream hoodie, the seal already broken, listens with the girl who remembers — gold in her hair, her wedding band still the one thing that will not come undone — and the husband who took a thread at his side, while Order, perfect and vast, waits above to hear what he will pay.</description>
+      <itunes:summary>ENTROPY — Episode 16 — "The City Asks a Price." Dawn over Detroit, and the city that rose does not rise for free. Street by street, rooftop by rooftop, Detroit stood between Entropy and heaven — and now, its threads converging like an open hand, the city asks a price for standing there. Entropy, in his torn cream hoodie, the seal already broken, listens with the girl who remembers — gold in her hair, her wedding band still the one thing that will not come undone — and the husband who took a thread at his side, while Order, perfect and vast, waits above to hear what he will pay.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 12:07:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/entropy/episode-16.mp4" length="13608581" type="video/mp4"/>
+      <guid isPermaLink="false">entropy-episode-016</guid>
+      <itunes:duration>10</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/entropy/cover-square.jpg"/>
+    </item>
+  </channel>
+</rss>
