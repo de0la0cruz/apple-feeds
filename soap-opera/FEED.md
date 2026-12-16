@@ -12,6 +12,7 @@ Built Dec 16, 2026 (Vivienne Ashby, posting + podcast lane) under Edgar's restar
 ## Episodes
 
 - **Episode 15** (produced Dec 15, 2026) — enclosure episode-15.mp4 = the produced episode file itself (1280×720, 10.0 s, **4,082,688 B**). Description = the episode's caption verbatim. Seeded Dec 16, 2026 so the show stands with a real video episode; new daily episodes append as they are produced and posted.
+- **Episode 16** (produced and posted Dec 16, 2026) — enclosure episode-16.mp4 = the produced episode file itself (1280×720, 10.0 s, **4,407,070 B**). Appended Dec 16, 2026 (commit a5c67a29); live-validated (feed byte-identical; enclosure HTTP 200, video/mp4, Content-Length 4407070 = declared = real).
 
 ## Deploy record — Dec 16, 2026 (Vivienne Ashby)
 
