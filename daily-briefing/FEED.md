@@ -13,6 +13,7 @@ Built Dec 16, 2026 (Vivienne Ashby, posting + podcast lane) under Edgar's restar
 ## Episodes
 
 - **Episode 8 (Revised) — December 15, 2026** — enclosure episode-8.mp4 is a feed encode (720×1280, 426.3 s, **26,739,858 B**) of the revised web-small encode; the masters stay in ~/workspace/teddy-bear-series/ as the archival files (the Git Data API deploy route rejects oversize blobs; a 59 MB blob was rejected Dec 15, 2026). Description = the episode's caption-ep8r-full.txt verbatim. Seeded Dec 16, 2026 so the show stands with a real video episode; new daily episodes append as they are produced and posted. This closes the Dec 15, 2026 podcast GAP for the revised briefing (the mp3 was never published audio-only, per the video-RSS ruling).
+- **Episode 9 — December 16, 2026** — enclosure episode-9.mp4 = the produced web-small encode itself (720×1280, 340.0 s, **26,604,382 B**). Description = the episode's complete text (header + full script verbatim). Appended Dec 16, 2026 (commit d4dc0ed1); live-validated (feed byte-identical; enclosure HTTP 200, video/mp4, Content-Length 26604382 = declared = real).
 
 ## Deploy record — Dec 16, 2026 (Vivienne Ashby)
 
