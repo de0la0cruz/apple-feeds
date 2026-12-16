@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:sy="http://purl.org/rss/1.0/modules/syndication/">
+  <channel>
+    <title>Curb, My New Celsius</title>
+    <link>https://de0la0cruz.github.io/apple-feeds/curb-video/feed.xml</link>
+    <atom:link href="https://de0la0cruz.github.io/apple-feeds/curb-video/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Curb, My New Celsius — the Paris Comedy of Edgar de la Cruz: episodes from his comedy series, from his writings only. Six British expat friends in Paris, one lost diamond ring, and the hunt that will not sit down. A new episode every day. Episodes are published as VIDEO (video/mp4 enclosures) under Edgar's Dec 15, 2026 ruling: podcast posting is video, carried by RSS — never silently replaced with audio. This video feed stands beside the series' audio feed (slug: curb); neither replaces the other.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <itunes:author>AntiGod NotGod</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Comedy"/>
+    <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg</url>
+      <title>Curb, My New Celsius</title>
+      <link>https://de0la0cruz.github.io/apple-feeds/curb-video/feed.xml</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
+    <item>
+      <title>Curb, My New Celsius — Episode 12 — The Wedding Van</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 12
+
+Edgar: The florist gave us the van's route, the driver's name, and the wedding's starting time. We are, officially, a parade.
+Francesca: Wedding van report. One van, forty peonies, one velvet case, and six Britons walking fast in a dignified manner.
+Kyle: We are not following a van. We are accompanying it, at a distance, like very committed weather.
+Brittany: One follows a wedding van the way one follows a bride, darling. Admiringly, and never in front.
+Eric: Friendly plan. We keep to the pavement, we wave at nobody, and if the van stops, we become students of architecture.
+Ivan: Every street in Paris is a corridor to a ceremony. Ours simply has better flowers.
+Edgar: The ping is steady. Front of the van, beside the bouquet, travelling at the speed of romance and traffic.
+Francesca: It stopped at the lights. So did we. A man sold us a newspaper out of pure sympathy.
+Brittany: The driver has seen us. He raised one eyebrow. In France that is a full press conference.
+Eric: I smiled and pointed at the flowers, which either explains everything or starts a rumour.
+Edgar: The town hall. Marble steps, two flags, and a notice board that takes weddings extremely personally.
+Francesca: Town hall report. One registrar, one queue of the beautifully dressed, and six Britons in yesterday's confidence.
+Kyle: There is a dress code implied by the steps. The steps are judging my shoes. The steps are right.
+Brittany: We are not guests. We have no invitation, no gift, and a beeping secret in a flower van.
+Eric: Kind approach. We wait on the steps, we explain to the attendant, and nobody touches the confetti.
+Ivan: Confetti is legal tender at a wedding and evidence everywhere else.
+Edgar: The van doors open. Peonies first, then roses, then an arrangement the size of a small country.
+Francesca: Everything floral is being carried inside by people who have clearly rehearsed not dropping happiness.
+Kyle: I counted the boxes. Bouquet, buttonholes, two vases, and absolutely no velvet case carried past us.
+Brittany: Then the case is still in the van, or it went in earlier, hidden among the flowers like a shy guest.
+Eric: The driver is locking up. Shall I ask him, politely, in my best ceremonial French?
+Ivan: Ask slowly. A question about a ring at a wedding is a stone in a very polished pond.
+Edgar: He remembers it. A grey coat, a green scarf, rode up front and took the case inside himself, ten minutes ago.
+Kyle: He is the most courteous mystery in Paris. He leaves notes, tips drivers, and files nothing.
+Brittany: Wait. Listen. The ping. It has stopped moving. Somewhere inside, it has simply settled.
+Eric: Settled is new. Twelve stops of chasing, and the case has finally sat down like it lives there.
+Ivan: A lost thing that stops running has either been found, or is waiting to be.
+Edgar: The attendant is closing the doors. A wedding is beginning, and uninvited Britons may not follow a ping into it.
+Francesca: Then we wait on these steps, with the route, the time, and the sound of our ring settling indoors.
+Edgar: The van kept the flowers, the driver kept his eyebrow, and the hunt now waits on the town hall steps.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 12
+
+Edgar: The florist gave us the van's route, the driver's name, and the wedding's starting time. We are, officially, a parade.
+Francesca: Wedding van report. One van, forty peonies, one velvet case, and six Britons walking fast in a dignified manner.
+Kyle: We are not following a van. We are accompanying it, at a distance, like very committed weather.
+Brittany: One follows a wedding van the way one follows a bride, darling. Admiringly, and never in front.
+Eric: Friendly plan. We keep to the pavement, we wave at nobody, and if the van stops, we become students of architecture.
+Ivan: Every street in Paris is a corridor to a ceremony. Ours simply has better flowers.
+Edgar: The ping is steady. Front of the van, beside the bouquet, travelling at the speed of romance and traffic.
+Francesca: It stopped at the lights. So did we. A man sold us a newspaper out of pure sympathy.
+Brittany: The driver has seen us. He raised one eyebrow. In France that is a full press conference.
+Eric: I smiled and pointed at the flowers, which either explains everything or starts a rumour.
+Edgar: The town hall. Marble steps, two flags, and a notice board that takes weddings extremely personally.
+Francesca: Town hall report. One registrar, one queue of the beautifully dressed, and six Britons in yesterday's confidence.
+Kyle: There is a dress code implied by the steps. The steps are judging my shoes. The steps are right.
+Brittany: We are not guests. We have no invitation, no gift, and a beeping secret in a flower van.
+Eric: Kind approach. We wait on the steps, we explain to the attendant, and nobody touches the confetti.
+Ivan: Confetti is legal tender at a wedding and evidence everywhere else.
+Edgar: The van doors open. Peonies first, then roses, then an arrangement the size of a small country.
+Francesca: Everything floral is being carried inside by people who have clearly rehearsed not dropping happiness.
+Kyle: I counted the boxes. Bouquet, buttonholes, two vases, and absolutely no velvet case carried past us.
+Brittany: Then the case is still in the van, or it went in earlier, hidden among the flowers like a shy guest.
+Eric: The driver is locking up. Shall I ask him, politely, in my best ceremonial French?
+Ivan: Ask slowly. A question about a ring at a wedding is a stone in a very polished pond.
+Edgar: He remembers it. A grey coat, a green scarf, rode up front and took the case inside himself, ten minutes ago.
+Kyle: He is the most courteous mystery in Paris. He leaves notes, tips drivers, and files nothing.
+Brittany: Wait. Listen. The ping. It has stopped moving. Somewhere inside, it has simply settled.
+Eric: Settled is new. Twelve stops of chasing, and the case has finally sat down like it lives there.
+Ivan: A lost thing that stops running has either been found, or is waiting to be.
+Edgar: The attendant is closing the doors. A wedding is beginning, and uninvited Britons may not follow a ping into it.
+Francesca: Then we wait on these steps, with the route, the time, and the sound of our ring settling indoors.
+Edgar: The van kept the flowers, the driver kept his eyebrow, and the hunt now waits on the town hall steps.</itunes:summary>
+      <pubDate>Tue, 15 Dec 2026 17:26:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-12.mp4" length="16704652" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-012</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+  </channel>
+</rss>
