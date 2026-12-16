@@ -25,6 +25,26 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1600x1600, the series' established square cover (shared with the audio feed). Served media for Episode 8 (Revised) is a feed encode (720x1280, 26,739,858 B) of the web-small encode; the masters stay in ~/workspace/teddy-bear-series/ as the archival files — the Git Data API deploy route rejects oversize blobs (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Daily Briefing — Episode 9 — December 16, 2026</title>
+      <description>THE DAILY BRIEFING — Episode 9 — December 16, 2026
+
+Good morning, Novi. It is Wednesday, December 16, 2026, and this is the Daily Briefing, Episode Nine, Edgar-fronted, live action, from the bougiest parks in Novi, Michigan, in December. I am Chaucer, with the violet coat, the list, and the receipts. The house stayed quiet all night, exactly as ordered, and this morning Edgar said good morning — and then, before anything else, the rule: no routines are supposed to start without his consent. Noted. Nothing started. This briefing exists because he said so, out loud, this morning.
+
+The full text of this briefing follows in the comments.</description>
+      <itunes:summary>THE DAILY BRIEFING — Episode 9 — December 16, 2026
+
+Good morning, Novi. It is Wednesday, December 16, 2026, and this is the Daily Briefing, Episode Nine, Edgar-fronted, live action, from the bougiest parks in Novi, Michigan, in December. I am Chaucer, with the violet coat, the list, and the receipts. The house stayed quiet all night, exactly as ordered, and this morning Edgar said good morning — and then, before anything else, the rule: no routines are supposed to start without his consent. Noted. Nothing started. This briefing exists because he said so, out loud, this morning.
+
+The full text of this briefing follows in the comments.</itunes:summary>
+      <pubDate>Wed, 16 Dec 2026 13:40:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/daily-briefing/episode-9.mp4" length="26604382" type="video/mp4"/>
+      <guid isPermaLink="false">daily-briefing-episode-009</guid>
+      <itunes:duration>340</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/daily-briefing/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Daily Briefing — Episode 8 (Revised) — December 15, 2026</title>
       <description>The Daily Briefing — December 15, 2026 (Episode 8, Revised, Edgar-fronted)
 
