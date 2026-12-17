@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 14 — The River Decides</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 14
+
+Edgar: The scarf is moving. Riverward. Positions, everyone. We are now a walking tour that nobody booked.
+Francesca: Trail report. Green scarf, steady pace, handbag held like it weighs exactly one secret and a sandwich.
+Kyle: I have rehearsed riverside casual. I am walking near a railing with the confidence of a man who belongs to the railing.
+Brittany: One does not hurry beside the Seine, darling. The river has been unbothered for centuries. Match its energy.
+Eric: Friendly plan. We follow at a respectful distance, we smile at fishermen, and nobody says the word ring within earshot of a gendarme.
+Ivan: Every hunt ends at water. Ours has chosen the oldest witness in Paris.
+Edgar: The ping agrees. Louder near the steps down. The ring wants a view.
+Francesca: She has stopped at a bookstall. She is browsing. Criminals in films never browse. Keepers browse for entire chapters.
+Kyle: She asked the bookseller a question and he answered with a shrug, a paragraph, and a small philosophy of rivers.
+Brittany: That is not a shrug. That is a Parisian book review.
+Eric: We take the next stall. Slowly. In bookstall law, enthusiasm is a browsing offence.
+Ivan: She bought a book. An old one. She put the handbag down to pay, and the ping did not move. The ring stayed with her hand.
+Edgar: Stayed. Or was never in the bag at all. Francesca. Watch the scarf, not the bag.
+Francesca: Scarf report. It is not decoration. She keeps touching it, the way you check a pocket for keys. The secret is in the scarf.
+Kyle: The ring is in the scarf. I would like it noted that the scarf has now carried this plot further than any of us.
+Brittany: A green scarf, a winter river, a secret worn at the throat. Darling, this is no longer a hunt. This is a portrait.
+Eric: She is walking again. Toward the bridge. The ping is walking with her, practically humming.
+Ivan: Bridges are decisions. Whatever crosses, something stays on this side.
+Edgar: We cross behind her. Spread out. We are six separate tourists who have never met.
+Francesca: Mid-bridge report. She has stopped. She is looking at the water. The handbag is open.
+Kyle: Open handbag, mid-bridge, over water. I have seen this film and I did not enjoy the paperwork.
+Brittany: She is taking something out. Small. Bright. Oh no. Oh no, darling, she is holding it over the river.
+Eric: Nobody move. Nobody shout. In Paris, shouting at a bridge is a municipal event.
+Ivan: She is not throwing. She is showing. She turned. She knew we were here. She has always known.
+Edgar: She is holding the ring up to the light, and she is smiling at us across the bridge like the river itself just told her a joke.
+Francesca: Final report, revised. The scarf kept the ring, the river kept its counsel, and the hunt has become an introduction.
+Kyle: I would like it noted that the decoy got a café table and the real ring got a bridge. Standards.
+Brittany: Then we introduce ourselves, darling. Admiringly, and never over water.
+Eric: The bookseller has followed us onto the bridge with my change and a second philosophy of rivers.
+Edgar: The scarf kept the ring, the river kept the secret, and tomorrow the hunt learns her name.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 14
+
+Edgar: The scarf is moving. Riverward. Positions, everyone. We are now a walking tour that nobody booked.
+Francesca: Trail report. Green scarf, steady pace, handbag held like it weighs exactly one secret and a sandwich.
+Kyle: I have rehearsed riverside casual. I am walking near a railing with the confidence of a man who belongs to the railing.
+Brittany: One does not hurry beside the Seine, darling. The river has been unbothered for centuries. Match its energy.
+Eric: Friendly plan. We follow at a respectful distance, we smile at fishermen, and nobody says the word ring within earshot of a gendarme.
+Ivan: Every hunt ends at water. Ours has chosen the oldest witness in Paris.
+Edgar: The ping agrees. Louder near the steps down. The ring wants a view.
+Francesca: She has stopped at a bookstall. She is browsing. Criminals in films never browse. Keepers browse for entire chapters.
+Kyle: She asked the bookseller a question and he answered with a shrug, a paragraph, and a small philosophy of rivers.
+Brittany: That is not a shrug. That is a Parisian book review.
+Eric: We take the next stall. Slowly. In bookstall law, enthusiasm is a browsing offence.
+Ivan: She bought a book. An old one. She put the handbag down to pay, and the ping did not move. The ring stayed with her hand.
+Edgar: Stayed. Or was never in the bag at all. Francesca. Watch the scarf, not the bag.
+Francesca: Scarf report. It is not decoration. She keeps touching it, the way you check a pocket for keys. The secret is in the scarf.
+Kyle: The ring is in the scarf. I would like it noted that the scarf has now carried this plot further than any of us.
+Brittany: A green scarf, a winter river, a secret worn at the throat. Darling, this is no longer a hunt. This is a portrait.
+Eric: She is walking again. Toward the bridge. The ping is walking with her, practically humming.
+Ivan: Bridges are decisions. Whatever crosses, something stays on this side.
+Edgar: We cross behind her. Spread out. We are six separate tourists who have never met.
+Francesca: Mid-bridge report. She has stopped. She is looking at the water. The handbag is open.
+Kyle: Open handbag, mid-bridge, over water. I have seen this film and I did not enjoy the paperwork.
+Brittany: She is taking something out. Small. Bright. Oh no. Oh no, darling, she is holding it over the river.
+Eric: Nobody move. Nobody shout. In Paris, shouting at a bridge is a municipal event.
+Ivan: She is not throwing. She is showing. She turned. She knew we were here. She has always known.
+Edgar: She is holding the ring up to the light, and she is smiling at us across the bridge like the river itself just told her a joke.
+Francesca: Final report, revised. The scarf kept the ring, the river kept its counsel, and the hunt has become an introduction.
+Kyle: I would like it noted that the decoy got a café table and the real ring got a bridge. Standards.
+Brittany: Then we introduce ourselves, darling. Admiringly, and never over water.
+Eric: The bookseller has followed us onto the bridge with my change and a second philosophy of rivers.
+Edgar: The scarf kept the ring, the river kept the secret, and tomorrow the hunt learns her name.</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 14:28:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-14.mp4" length="39513283" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-014</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 13 — The Doors Open</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 13
 
