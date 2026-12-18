@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 15 — The Introduction</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 15
+
+Edgar: Positions, everyone. Today we do not follow her. Today we are introduced. I have prepared a short speech. It is four pages.
+Francesca: Introduction report. She is at the café by the bridge, green scarf, coffee, entirely unsurprised to see us.
+Kyle: I have rehearsed being introduced. It involves standing still and not crouching behind a bookstall. Growth.
+Brittany: One does not apologise for following a lady, darling. One arrives, beautifully, as if the following were a rumour.
+Eric: Friendly plan. Bonjour first, business second, and nobody says surveillance before the coffee.
+Ivan: A name is a door. For fourteen episodes we have been knocking on the wall beside it.
+Edgar: Order of speaking. I open, as the one who lost the ring. Francesca translates my dignity. Kyle says nothing until spoken to.
+Kyle: Noted. I shall radiate silent remorse, which in my face reads as mild hunger.
+Francesca: Also, in Paris you never shake hands over a threshold or a diamond misunderstanding. We prepared both.
+Francesca: She is looking at us, book down, smiling like a woman who has read the minutes of our meetings.
+Brittany: She knew our names before we said them. The waiter told her. We discuss our plans at full volume, daily.
+Eric: She has stood up. Nobody panic. Standing is legal. She is coming to us, which saves us most of the speech.
+Brittany: She wears the scarf like a signature, darling. One does not forge a signature. One admires it, from a lawful distance.
+Ivan: She crosses the café like weather arriving. We are the coastline.
+Edgar: She has handed me a card. Engraved. Nobody has handed me a card since 1997, and that was a dentist.
+Francesca: Read it, Edgar. Slowly. The hunt has been waiting two weeks for this line.
+Edgar: Colette Aubert. Madame Colette Aubert. The green scarf has a name, and the name has very good handwriting.
+Kyle: Noted for the record: she introduced herself to us. We followed her for days; she did the introducing. Standards, again.
+Brittany: She says, through the waiter, that a lady does not surrender a diamond to strangers behind a bookstall. She surrenders it to acquaintances, over tea.
+Eric: Translation. We were not tested on speed. We were tested on manners, and we have been failing since November.
+Kyle: For the record, I hid behind Balzac for three days. I want my remorse minuted in a classic edition.
+Ivan: She kept the ring the way Paris keeps everything. Behind a small ceremony.
+Edgar: I attempted page one of the speech. She raised one eyebrow. The speech is retired, all four pages. The eyebrow has spoken.
+Francesca: Terms report. Tea, tomorrow, four o'clock, this café, her table. The ring attends, in the scarf, as guest of honour.
+Kyle: A guest of honour we may not ask for until the second cup. There is always a second-cup rule.
+Brittany: She chose the window table, darling. Even her conditions have better lighting than our whole investigation.
+Eric: And we must apologise to the bookseller, whose stall was our hiding place. He accepts payment in book purchases and dignity.
+Ivan: Tomorrow we drink tea with the woman we followed, and the river will pretend it saw nothing.
+Eric: Friendly addendum. I bought the bookseller a book about rivers. He shrugged, warmly. We are forgiven in paperback.
+Edgar: The hunt has a name, a table, and a four o'clock. Colette Aubert kept our ring safe, and all she ever wanted was a proper bonjour.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 15
+
+Edgar: Positions, everyone. Today we do not follow her. Today we are introduced. I have prepared a short speech. It is four pages.
+Francesca: Introduction report. She is at the café by the bridge, green scarf, coffee, entirely unsurprised to see us.
+Kyle: I have rehearsed being introduced. It involves standing still and not crouching behind a bookstall. Growth.
+Brittany: One does not apologise for following a lady, darling. One arrives, beautifully, as if the following were a rumour.
+Eric: Friendly plan. Bonjour first, business second, and nobody says surveillance before the coffee.
+Ivan: A name is a door. For fourteen episodes we have been knocking on the wall beside it.
+Edgar: Order of speaking. I open, as the one who lost the ring. Francesca translates my dignity. Kyle says nothing until spoken to.
+Kyle: Noted. I shall radiate silent remorse, which in my face reads as mild hunger.
+Francesca: Also, in Paris you never shake hands over a threshold or a diamond misunderstanding. We prepared both.
+Francesca: She is looking at us, book down, smiling like a woman who has read the minutes of our meetings.
+Brittany: She knew our names before we said them. The waiter told her. We discuss our plans at full volume, daily.
+Eric: She has stood up. Nobody panic. Standing is legal. She is coming to us, which saves us most of the speech.
+Brittany: She wears the scarf like a signature, darling. One does not forge a signature. One admires it, from a lawful distance.
+Ivan: She crosses the café like weather arriving. We are the coastline.
+Edgar: She has handed me a card. Engraved. Nobody has handed me a card since 1997, and that was a dentist.
+Francesca: Read it, Edgar. Slowly. The hunt has been waiting two weeks for this line.
+Edgar: Colette Aubert. Madame Colette Aubert. The green scarf has a name, and the name has very good handwriting.
+Kyle: Noted for the record: she introduced herself to us. We followed her for days; she did the introducing. Standards, again.
+Brittany: She says, through the waiter, that a lady does not surrender a diamond to strangers behind a bookstall. She surrenders it to acquaintances, over tea.
+Eric: Translation. We were not tested on speed. We were tested on manners, and we have been failing since November.
+Kyle: For the record, I hid behind Balzac for three days. I want my remorse minuted in a classic edition.
+Ivan: She kept the ring the way Paris keeps everything. Behind a small ceremony.
+Edgar: I attempted page one of the speech. She raised one eyebrow. The speech is retired, all four pages. The eyebrow has spoken.
+Francesca: Terms report. Tea, tomorrow, four o'clock, this café, her table. The ring attends, in the scarf, as guest of honour.
+Kyle: A guest of honour we may not ask for until the second cup. There is always a second-cup rule.
+Brittany: She chose the window table, darling. Even her conditions have better lighting than our whole investigation.
+Eric: And we must apologise to the bookseller, whose stall was our hiding place. He accepts payment in book purchases and dignity.
+Ivan: Tomorrow we drink tea with the woman we followed, and the river will pretend it saw nothing.
+Eric: Friendly addendum. I bought the bookseller a book about rivers. He shrugged, warmly. We are forgiven in paperback.
+Edgar: The hunt has a name, a table, and a four o'clock. Colette Aubert kept our ring safe, and all she ever wanted was a proper bonjour.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 12:35:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-15.mp4" length="30583984" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-015</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 14 — The River Decides</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 14
 
