@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 17 — The Asking</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 17
+
+Edgar: Third cup, madeleines incoming, second cup already poured — so, for the first time in Paris, I am legally allowed to ask.
+Francesca: Asking report. Permission: granted. Courage: still in the cloakroom, asking if it needs a ticket.
+Kyle: I have reset the stopwatch. It no longer times cups. It times Edgar's bravery, a much smaller event.
+Brittany: The scarf sits between us, darling, ring uppermost. The guest of honour has better posture than us all.
+Eric: Friendly reminder. We ask like guests, receive like guests, and nobody lunges. Lunging turns tea into police reports.
+Ivan: To ask is easy. To ask beautifully, so the giver feels thanked first — that is the art of being alive.
+Edgar: The madeleines have arrived in a small warm fleet, and Colette is watching for the crime of dunking.
+Francesca: Dunking report. A madeleine may be dipped only once introduced to the tea socially. Strangers do not dunk.
+Kyle: I ate mine in two bites and was looked at like a man folding a map in public.
+Brittany: One does not eat a madeleine, darling. One receives it, admires its golden hill, then negotiates the crumbs.
+Eric: I have been given the madeleine with most character, which means Colette is watching me specifically.
+Ivan: A crumb on the tablecloth is a small moon. Leave it. Paris has tidied enough moons already.
+Edgar: Rehearsal, final version. Madame Colette, thank you for keeping it safe — no. Too short. I sound like returning a library book.
+Francesca: Version two was nine minutes and mentioned the AirTag twice. A request should curtsey, not lecture with slides.
+Kyle: Four rehearsals timed. The ask currently lasts longer than the hunt, and the hunt crossed two arrondissements.
+Brittany: Say it like returning a compliment, darling: lightly, looking at her, not the diamond. The diamond hears wanting.
+Eric: Friendly plan. Edgar asks once, clearly, thanks first. We radiate calm and pretend our hands have no opinions.
+Ivan: Every door in life is a person. You do not push a person. You knock, smile, and wait.
+Edgar: Madame Colette — thank you. You kept Brittany's grandmother's ring safe when strangers would have lost it. May I ask for it back?
+Francesca: That was it. Short, grateful, no slides. Her eyebrow received it like a letter expected for weeks.
+Kyle: Stopwatch, final entry: the actual ask took eleven seconds. Four rehearsals, three cups — eleven seconds of courage.
+Brittany: She is smiling, darling, her hand going to the scarf slowly, the way good news enters without overturning furniture.
+Eric: Nobody lunged. Let the record show six adults sat still while a diamond changed a café's temperature.
+Ivan: She is pleased. Not because we asked, but because we learned how. The asking was the examination.
+Edgar: Her answer has arrived in writing, on the back of her visiting card. Even her yes is engraved.
+Francesca: Reading for the hunt: the ring returns in person, properly, tomorrow — at her niece's wedding, family to family.
+Brittany: She wants me receiving it there, darling, as my grandmother's granddaughter. Excellent ceremony. Terrible logistics problem.
+Eric: The logistics problem, friendly summary: a wedding tomorrow, the ring attending, us attending — uninvited, technically, entirely.
+Ivan: A door again. Tomorrow we do not push it. We arrive like weather: expected by no one, discussed by everyone.
+Edgar: The ring stays in Colette Aubert's green scarf tonight, the asking done and done well — and tomorrow, uninvited, we go to a wedding.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 17
+
+Edgar: Third cup, madeleines incoming, second cup already poured — so, for the first time in Paris, I am legally allowed to ask.
+Francesca: Asking report. Permission: granted. Courage: still in the cloakroom, asking if it needs a ticket.
+Kyle: I have reset the stopwatch. It no longer times cups. It times Edgar's bravery, a much smaller event.
+Brittany: The scarf sits between us, darling, ring uppermost. The guest of honour has better posture than us all.
+Eric: Friendly reminder. We ask like guests, receive like guests, and nobody lunges. Lunging turns tea into police reports.
+Ivan: To ask is easy. To ask beautifully, so the giver feels thanked first — that is the art of being alive.
+Edgar: The madeleines have arrived in a small warm fleet, and Colette is watching for the crime of dunking.
+Francesca: Dunking report. A madeleine may be dipped only once introduced to the tea socially. Strangers do not dunk.
+Kyle: I ate mine in two bites and was looked at like a man folding a map in public.
+Brittany: One does not eat a madeleine, darling. One receives it, admires its golden hill, then negotiates the crumbs.
+Eric: I have been given the madeleine with most character, which means Colette is watching me specifically.
+Ivan: A crumb on the tablecloth is a small moon. Leave it. Paris has tidied enough moons already.
+Edgar: Rehearsal, final version. Madame Colette, thank you for keeping it safe — no. Too short. I sound like returning a library book.
+Francesca: Version two was nine minutes and mentioned the AirTag twice. A request should curtsey, not lecture with slides.
+Kyle: Four rehearsals timed. The ask currently lasts longer than the hunt, and the hunt crossed two arrondissements.
+Brittany: Say it like returning a compliment, darling: lightly, looking at her, not the diamond. The diamond hears wanting.
+Eric: Friendly plan. Edgar asks once, clearly, thanks first. We radiate calm and pretend our hands have no opinions.
+Ivan: Every door in life is a person. You do not push a person. You knock, smile, and wait.
+Edgar: Madame Colette — thank you. You kept Brittany's grandmother's ring safe when strangers would have lost it. May I ask for it back?
+Francesca: That was it. Short, grateful, no slides. Her eyebrow received it like a letter expected for weeks.
+Kyle: Stopwatch, final entry: the actual ask took eleven seconds. Four rehearsals, three cups — eleven seconds of courage.
+Brittany: She is smiling, darling, her hand going to the scarf slowly, the way good news enters without overturning furniture.
+Eric: Nobody lunged. Let the record show six adults sat still while a diamond changed a café's temperature.
+Ivan: She is pleased. Not because we asked, but because we learned how. The asking was the examination.
+Edgar: Her answer has arrived in writing, on the back of her visiting card. Even her yes is engraved.
+Francesca: Reading for the hunt: the ring returns in person, properly, tomorrow — at her niece's wedding, family to family.
+Brittany: She wants me receiving it there, darling, as my grandmother's granddaughter. Excellent ceremony. Terrible logistics problem.
+Eric: The logistics problem, friendly summary: a wedding tomorrow, the ring attending, us attending — uninvited, technically, entirely.
+Ivan: A door again. Tomorrow we do not push it. We arrive like weather: expected by no one, discussed by everyone.
+Edgar: The ring stays in Colette Aubert's green scarf tonight, the asking done and done well — and tomorrow, uninvited, we go to a wedding.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 13:18:39 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-17.mp4" length="27384714" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-017</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+<item>
       <title>Curb, My New Celsius — Episode 16 — Tea</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 16
 
