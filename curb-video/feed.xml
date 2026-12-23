@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 20 — Uphill to Montmartre</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 20
+
+Edgar: The case has left the market in a tote bag, at a purposeful walk, uphill. My guilt is in training. It has bought little shoes.
+Francesca: Ping report. North, rising, and smug about it. Montmartre. The case is climbing faster than we are.
+Brittany: It is not just a case, darlings. My grandmother kept her ring in it. Now it is sightseeing alone. Velvet family travels first class.
+Kyle: Climb timing. Market to summit, brisk pace, forty-one minutes. Dignified pace, unknown. That column stays respectfully blank.
+Ivan: A hill is Paris standing up to see who is serious. The case is serious. We are still deciding.
+Eric: Friendly plan. Follow the tote, step by step, bonjour to anyone we overtake, and nobody trades the ring for anything. Ever.
+Edgar: The ring is home on Brittany's hand, photographed by my conscience hourly. At large: its empty house, going uphill.
+Francesca: Overtaking report. On narrow steps: pardon, smile, pass on the left. We have been passed, twice, by a lady with shopping.
+Brittany: My heels were not consulted about Montmartre, darlings. They have complained, in writing, against gravity, the cobbles, and Edgar.
+Kyle: Rest-stop timing. Ninety seconds of rest earns four minutes of climbing. Any longer, the rest becomes the destination. It has happened before.
+Ivan: Rest is the comma in a climb. Too many commas, and the sentence forgets it was going anywhere.
+Eric: Friendly reminder. Bonjour to the portrait artist before the easel. Eyes second, manners first. Paris grades us on this.
+Edgar: I said bonjour to the easel, artist, and a pigeon, in the wrong order. The artist forgave me. The pigeon is considering it.
+Francesca: Terrace report. The tote has stopped for coffee on the slope. If it orders cake, we are here until spring. Formation sitting, please.
+Brittany: Formation sitting, darlings, means six people pretending not to wait, in a row, facing a handbag. We are extremely natural at it.
+Kyle: Waiting timing. Five minutes, twenty-two seconds of not waiting. It is now the most committed performance in Montmartre.
+Ivan: Emptiness travels light and stops for coffee. The case has learnt Paris perfectly. More Parisian than any of us.
+Eric: Friendly plan. When the tote moves, we move, two terraces behind, like weather. Nobody scurries. Scurrying is how cases escape.
+Edgar: My guilt has transferred itself, neatly, from ring to case to staircase. The only thing about me getting fitter.
+Francesca: Ping report. Closer, slower, suddenly very still. Either the case has arrived, or it is posing for a portrait.
+Brittany: If it is posing, darlings, it had better be the good side. The hinge side. Family is photographed hinge side only.
+Kyle: Proximity timing. Twelve paces to that easel, walking like people with no interest in easels, tote bags, or velvet.
+Ivan: Even emptiness must catch its breath at the top of a hill, and admire what it cost to arrive.
+Eric: Friendly reminder. We approach politely, ask properly, and if the answer is no, accept it at café pace, with dignity.
+Edgar: There. Beside the easel, under the artist's stool: the tote, down, open, and something velvet catching the light.
+Francesca: Confirmation report. Ping: here. Volume: full. Between us and it: one terrace, one painting, one very patient artist.
+Brittany: Hold my ring hand, darlings, metaphorically. If I faint uphill, I faint as a woman whose jewellery is finally complete.
+Kyle: Interruption timing. The waiter moved the tote in under two seconds. Two seconds. Parisian waiters should compete professionally.
+Ivan: The trail points onward, my friends, to the little vineyard wall on the Rue des Saules. The bag is being carried there now.
+Edgar: Montmartre kept our ending at the top of the hill, then moved it round another corner. Tomorrow, the vineyard wall.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 20
+
+Edgar: The case has left the market in a tote bag, at a purposeful walk, uphill. My guilt is in training. It has bought little shoes.
+Francesca: Ping report. North, rising, and smug about it. Montmartre. The case is climbing faster than we are.
+Brittany: It is not just a case, darlings. My grandmother kept her ring in it. Now it is sightseeing alone. Velvet family travels first class.
+Kyle: Climb timing. Market to summit, brisk pace, forty-one minutes. Dignified pace, unknown. That column stays respectfully blank.
+Ivan: A hill is Paris standing up to see who is serious. The case is serious. We are still deciding.
+Eric: Friendly plan. Follow the tote, step by step, bonjour to anyone we overtake, and nobody trades the ring for anything. Ever.
+Edgar: The ring is home on Brittany's hand, photographed by my conscience hourly. At large: its empty house, going uphill.
+Francesca: Overtaking report. On narrow steps: pardon, smile, pass on the left. We have been passed, twice, by a lady with shopping.
+Brittany: My heels were not consulted about Montmartre, darlings. They have complained, in writing, against gravity, the cobbles, and Edgar.
+Kyle: Rest-stop timing. Ninety seconds of rest earns four minutes of climbing. Any longer, the rest becomes the destination. It has happened before.
+Ivan: Rest is the comma in a climb. Too many commas, and the sentence forgets it was going anywhere.
+Eric: Friendly reminder. Bonjour to the portrait artist before the easel. Eyes second, manners first. Paris grades us on this.
+Edgar: I said bonjour to the easel, artist, and a pigeon, in the wrong order. The artist forgave me. The pigeon is considering it.
+Francesca: Terrace report. The tote has stopped for coffee on the slope. If it orders cake, we are here until spring. Formation sitting, please.
+Brittany: Formation sitting, darlings, means six people pretending not to wait, in a row, facing a handbag. We are extremely natural at it.
+Kyle: Waiting timing. Five minutes, twenty-two seconds of not waiting. It is now the most committed performance in Montmartre.
+Ivan: Emptiness travels light and stops for coffee. The case has learnt Paris perfectly. More Parisian than any of us.
+Eric: Friendly plan. When the tote moves, we move, two terraces behind, like weather. Nobody scurries. Scurrying is how cases escape.
+Edgar: My guilt has transferred itself, neatly, from ring to case to staircase. The only thing about me getting fitter.
+Francesca: Ping report. Closer, slower, suddenly very still. Either the case has arrived, or it is posing for a portrait.
+Brittany: If it is posing, darlings, it had better be the good side. The hinge side. Family is photographed hinge side only.
+Kyle: Proximity timing. Twelve paces to that easel, walking like people with no interest in easels, tote bags, or velvet.
+Ivan: Even emptiness must catch its breath at the top of a hill, and admire what it cost to arrive.
+Eric: Friendly reminder. We approach politely, ask properly, and if the answer is no, accept it at café pace, with dignity.
+Edgar: There. Beside the easel, under the artist's stool: the tote, down, open, and something velvet catching the light.
+Francesca: Confirmation report. Ping: here. Volume: full. Between us and it: one terrace, one painting, one very patient artist.
+Brittany: Hold my ring hand, darlings, metaphorically. If I faint uphill, I faint as a woman whose jewellery is finally complete.
+Kyle: Interruption timing. The waiter moved the tote in under two seconds. Two seconds. Parisian waiters should compete professionally.
+Ivan: The trail points onward, my friends, to the little vineyard wall on the Rue des Saules. The bag is being carried there now.
+Edgar: Montmartre kept our ending at the top of the hill, then moved it round another corner. Tomorrow, the vineyard wall.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 12:21:03 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-20.mp4" length="35428991" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-020</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 19 — The Empty Case</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 19
 
