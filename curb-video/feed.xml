@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 21 — The Vineyard Wall</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 21
+
+Edgar: Rue des Saules, at last. The waiter carried the tote to this vineyard wall, and my guilt has arrived in formal dress.
+Francesca: Ping report. Here, steady, and pleased with itself. The empty case is within admiring distance of the Clos Montmartre vines.
+Brittany: It is not merely a case, darlings. My grandmother kept her ring in it. Velvet family is greeted properly, with posture.
+Kyle: Wall timing. Six people admiring one wall politely: minute one. Nobody has leaned, pointed, or committed a vineyard offence.
+Ivan: A wall is a garden standing upright to think. Vines climb slowly because arriving is a form of manners.
+Eric: Friendly plan. Bonjour to the keeper before anyone looks at a vine. Greeting first, botany second, longing third.
+Edgar: I said bonjour to the keeper, the gate, and an official-looking vine, in ascending order. The keeper accepted. The vine withheld judgement.
+Francesca: Etiquette report. Do not lean on the wall. Do not touch the vines. Do not photograph grapes as if they owed us money.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. I guard it from walls now. Progress is a strange direction.
+Kyle: Leaning audit. Zero leans. One near-lean, corrected by conscience and Francesca. The wall remains unleaned upon and quietly grateful.
+Ivan: Patience ripens what hurry bruises. The case has waited all over Paris. It could teach a masterclass, with slides.
+Eric: Friendly reminder. We stand in a respectful row, at a respectful distance, like visitors to a small green cathedral.
+Edgar: There, beside the gate: the tote, set down at the wall, open, and something velvet catching the light.
+Francesca: Confirmation report. Ping: here. Volume: full. Between us and it: one gate, one keeper, and the entire law of politeness.
+Brittany: Hold my ring hand, darlings, metaphorically. The case shall be greeted as family, hinge side first.
+Kyle: Opportunity timing. The waiter set the tote down to help with a crate. Window of politeness: forty seconds.
+Ivan: Even a waiter is a river when a crate calls. Things are carried and set down. Only the wall stays to witness.
+Eric: Friendly approach. Ask the keeper properly, explain plainly, and nobody reaches through a gate like a raccoon in gloves.
+Edgar: Keeper consulted. The case may be viewed, not seized. Viewed. Paris has invented a ceremony where my impatience lived.
+Francesca: Discovery report. By the gate: a small brass vineyard token, stamped with grapes and a careful number.
+Brittany: A token, darlings. The case travels with accessories. First an AirTag, now brass. Velvet family collects luggage like opera collects curtains.
+Kyle: Token timing. Dropped recently, still warm from a pocket. Whoever carried the tote carried this too. The arithmetic is dancing.
+Ivan: A token is a promise that has learned to be small. Someone means the case to be claimed, properly, at the proper place.
+Eric: Friendly reading. The token gives an address and an hour: the little pink house beside the vineyard, at noon.
+Edgar: The waiter has lifted the tote again, calmly, in under two seconds. The case goes onward, and so does my education.
+Francesca: Departure report. Ping moving gently toward the pink house. Not fleeing. Proceeding. In Paris, even escape observes lunch.
+Brittany: Then we proceed too, darlings. At noon I shall greet that case like a relative returning from a long cruise.
+Kyle: Appointment timing. Noon, pink house, one token, six friends, zero leaning. The stopwatch is already behaving beautifully.
+Ivan: The vineyard keeps what the wall protects, and the pink house keeps the next question. Some doors open only at noon.
+Eric: Friendly plan. Tomorrow, pink house, noon, token in hand, bonjour before everything. Episode twenty-two begins with lunch and a gate.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 21
+
+Edgar: Rue des Saules, at last. The waiter carried the tote to this vineyard wall, and my guilt has arrived in formal dress.
+Francesca: Ping report. Here, steady, and pleased with itself. The empty case is within admiring distance of the Clos Montmartre vines.
+Brittany: It is not merely a case, darlings. My grandmother kept her ring in it. Velvet family is greeted properly, with posture.
+Kyle: Wall timing. Six people admiring one wall politely: minute one. Nobody has leaned, pointed, or committed a vineyard offence.
+Ivan: A wall is a garden standing upright to think. Vines climb slowly because arriving is a form of manners.
+Eric: Friendly plan. Bonjour to the keeper before anyone looks at a vine. Greeting first, botany second, longing third.
+Edgar: I said bonjour to the keeper, the gate, and an official-looking vine, in ascending order. The keeper accepted. The vine withheld judgement.
+Francesca: Etiquette report. Do not lean on the wall. Do not touch the vines. Do not photograph grapes as if they owed us money.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. I guard it from walls now. Progress is a strange direction.
+Kyle: Leaning audit. Zero leans. One near-lean, corrected by conscience and Francesca. The wall remains unleaned upon and quietly grateful.
+Ivan: Patience ripens what hurry bruises. The case has waited all over Paris. It could teach a masterclass, with slides.
+Eric: Friendly reminder. We stand in a respectful row, at a respectful distance, like visitors to a small green cathedral.
+Edgar: There, beside the gate: the tote, set down at the wall, open, and something velvet catching the light.
+Francesca: Confirmation report. Ping: here. Volume: full. Between us and it: one gate, one keeper, and the entire law of politeness.
+Brittany: Hold my ring hand, darlings, metaphorically. The case shall be greeted as family, hinge side first.
+Kyle: Opportunity timing. The waiter set the tote down to help with a crate. Window of politeness: forty seconds.
+Ivan: Even a waiter is a river when a crate calls. Things are carried and set down. Only the wall stays to witness.
+Eric: Friendly approach. Ask the keeper properly, explain plainly, and nobody reaches through a gate like a raccoon in gloves.
+Edgar: Keeper consulted. The case may be viewed, not seized. Viewed. Paris has invented a ceremony where my impatience lived.
+Francesca: Discovery report. By the gate: a small brass vineyard token, stamped with grapes and a careful number.
+Brittany: A token, darlings. The case travels with accessories. First an AirTag, now brass. Velvet family collects luggage like opera collects curtains.
+Kyle: Token timing. Dropped recently, still warm from a pocket. Whoever carried the tote carried this too. The arithmetic is dancing.
+Ivan: A token is a promise that has learned to be small. Someone means the case to be claimed, properly, at the proper place.
+Eric: Friendly reading. The token gives an address and an hour: the little pink house beside the vineyard, at noon.
+Edgar: The waiter has lifted the tote again, calmly, in under two seconds. The case goes onward, and so does my education.
+Francesca: Departure report. Ping moving gently toward the pink house. Not fleeing. Proceeding. In Paris, even escape observes lunch.
+Brittany: Then we proceed too, darlings. At noon I shall greet that case like a relative returning from a long cruise.
+Kyle: Appointment timing. Noon, pink house, one token, six friends, zero leaning. The stopwatch is already behaving beautifully.
+Ivan: The vineyard keeps what the wall protects, and the pink house keeps the next question. Some doors open only at noon.
+Eric: Friendly plan. Tomorrow, pink house, noon, token in hand, bonjour before everything. Episode twenty-two begins with lunch and a gate.</itunes:summary>
+      <pubDate>Thu, 24 Dec 2026 13:29:44 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-21.mp4" length="38472004" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-021</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 20 — Uphill to Montmartre</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 20
 
