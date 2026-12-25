@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 22 — The Pink House at Noon</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 22
+
+Edgar: Noon precisely, the pink house, and one brass token. My guilt has dressed for lunch and brought documentation.
+Francesca: Ping report. Here, steady, and smugger. The empty case is within bonjour distance of La Maison Rose.
+Brittany: It is not merely pink, darlings. It is the pink of a house that has never apologised for being looked at.
+Kyle: Arrival timing. Eleven fifty-nine and fifty seconds at the gate. Ten seconds early. We shall wait with dignity.
+Ivan: A pink house at noon is a blush held perfectly still. Even the shutters seem to be keeping an appointment.
+Eric: Friendly plan. Bonjour to the house, bonjour to the terrace, bonjour to anyone holding a menu. Greeting first, staring second.
+Edgar: I said bonjour to the waiter, the shutter, and a gentleman photographing the corner. The gentleman nodded. The shutter withheld judgement.
+Francesca: Etiquette report. One does not photograph a house before greeting it. One does not point at a tote. One orders lunch.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Its empty case is dining out, and velvet family does not dine alone.
+Kyle: Queue timing. Four parties ahead, one table freeing, noon chime pending. The stopwatch and the church are in agreement.
+Ivan: Noon is the hour when shadows stand to attention. A case that travels by token clearly respects a timetable.
+Eric: Friendly presentation. Token forward, palm open, explanation plain, and nobody lunges at a tote like a heron at a picnic.
+Edgar: Token presented. The waiter studied the grapes, studied the number, and studied me, in ascending order of concern.
+Francesca: Result report. The token entitles the bearer to be expected. Expected, not seated. Paris has graded our importance very carefully.
+Brittany: Expected, darlings. The case travels with a booking. First an AirTag, now a reservation. Velvet family is becoming impossible to surprise.
+Kyle: Terrace timing. Table by the pink shutter in six minutes, provided nobody photographs the house into a later hour.
+Ivan: To be expected is a small door. Most of Paris is locked, and yet the expected are always somehow already inside.
+Eric: Friendly seating. Six friends, one terrace table, menus accepted with both hands, and eyes on the door like polite theatre.
+Edgar: There, by the shutter: the tote, set down beside the terrace table, open, and something velvet catching the noon light.
+Francesca: Confirmation report. Ping: here. Volume: full. Between us and it: one lunch service, one waiter, and the entire law of menus.
+Brittany: Hold my ring hand, darlings, metaphorically. The case shall be greeted between courses, hinge side first, like civilised people.
+Kyle: Opportunity timing. The waiter has gone for water. Window of politeness: thirty seconds, minus the time spent admiring it.
+Ivan: Even a tote rests at noon. Things carried all over Paris are set down, briefly, where the light is kindest.
+Eric: Friendly approach. Ask the waiter properly on his return, explain plainly, and let the case come to us like a guest.
+Edgar: Waiter returned. The case, he says, is expected elsewhere, and expected things are never handed over between courses.
+Francesca: Departure report. The waiter has lifted the tote again, calmly, in under two seconds. The ping is proceeding across the lane.
+Brittany: Then we proceed too, darlings, after paying properly. Velvet family does not flee a bill, however urgent the velvet.
+Kyle: Destination timing. The tote has crossed to the old cabaret across the lane, the one with the rabbit on its sign.
+Ivan: A pink house keeps the question until noon, and a cabaret keeps the answer until evening. Some doors open only after dark.
+Eric: Friendly plan. Tomorrow, the old cabaret, token in hand, bonjour before everything. Episode twenty-three begins with a rabbit and a door.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 22
+
+Edgar: Noon precisely, the pink house, and one brass token. My guilt has dressed for lunch and brought documentation.
+Francesca: Ping report. Here, steady, and smugger. The empty case is within bonjour distance of La Maison Rose.
+Brittany: It is not merely pink, darlings. It is the pink of a house that has never apologised for being looked at.
+Kyle: Arrival timing. Eleven fifty-nine and fifty seconds at the gate. Ten seconds early. We shall wait with dignity.
+Ivan: A pink house at noon is a blush held perfectly still. Even the shutters seem to be keeping an appointment.
+Eric: Friendly plan. Bonjour to the house, bonjour to the terrace, bonjour to anyone holding a menu. Greeting first, staring second.
+Edgar: I said bonjour to the waiter, the shutter, and a gentleman photographing the corner. The gentleman nodded. The shutter withheld judgement.
+Francesca: Etiquette report. One does not photograph a house before greeting it. One does not point at a tote. One orders lunch.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Its empty case is dining out, and velvet family does not dine alone.
+Kyle: Queue timing. Four parties ahead, one table freeing, noon chime pending. The stopwatch and the church are in agreement.
+Ivan: Noon is the hour when shadows stand to attention. A case that travels by token clearly respects a timetable.
+Eric: Friendly presentation. Token forward, palm open, explanation plain, and nobody lunges at a tote like a heron at a picnic.
+Edgar: Token presented. The waiter studied the grapes, studied the number, and studied me, in ascending order of concern.
+Francesca: Result report. The token entitles the bearer to be expected. Expected, not seated. Paris has graded our importance very carefully.
+Brittany: Expected, darlings. The case travels with a booking. First an AirTag, now a reservation. Velvet family is becoming impossible to surprise.
+Kyle: Terrace timing. Table by the pink shutter in six minutes, provided nobody photographs the house into a later hour.
+Ivan: To be expected is a small door. Most of Paris is locked, and yet the expected are always somehow already inside.
+Eric: Friendly seating. Six friends, one terrace table, menus accepted with both hands, and eyes on the door like polite theatre.
+Edgar: There, by the shutter: the tote, set down beside the terrace table, open, and something velvet catching the noon light.
+Francesca: Confirmation report. Ping: here. Volume: full. Between us and it: one lunch service, one waiter, and the entire law of menus.
+Brittany: Hold my ring hand, darlings, metaphorically. The case shall be greeted between courses, hinge side first, like civilised people.
+Kyle: Opportunity timing. The waiter has gone for water. Window of politeness: thirty seconds, minus the time spent admiring it.
+Ivan: Even a tote rests at noon. Things carried all over Paris are set down, briefly, where the light is kindest.
+Eric: Friendly approach. Ask the waiter properly on his return, explain plainly, and let the case come to us like a guest.
+Edgar: Waiter returned. The case, he says, is expected elsewhere, and expected things are never handed over between courses.
+Francesca: Departure report. The waiter has lifted the tote again, calmly, in under two seconds. The ping is proceeding across the lane.
+Brittany: Then we proceed too, darlings, after paying properly. Velvet family does not flee a bill, however urgent the velvet.
+Kyle: Destination timing. The tote has crossed to the old cabaret across the lane, the one with the rabbit on its sign.
+Ivan: A pink house keeps the question until noon, and a cabaret keeps the answer until evening. Some doors open only after dark.
+Eric: Friendly plan. Tomorrow, the old cabaret, token in hand, bonjour before everything. Episode twenty-three begins with a rabbit and a door.</itunes:summary>
+      <pubDate>Fri, 25 Dec 2026 12:07:37 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-22.mp4" length="36974390" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-022</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+<item>
       <title>Curb, My New Celsius — Episode 21 — The Vineyard Wall</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 21
 
