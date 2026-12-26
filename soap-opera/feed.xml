@@ -23,6 +23,18 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 15 cover frame and upscaled to Apple's minimum. Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Soap Opera — Episode 26</title>
+      <description>SOAP OPERA 📱🌙 — Episode 26 — "It's Monday morning — you were on that AI all night again, please sleep!" — Edgar Delacruz</description>
+      <itunes:summary>SOAP OPERA 📱🌙 — Episode 26 — "It's Monday morning — you were on that AI all night again, please sleep!" — Edgar Delacruz</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 12:40:28 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/soap-opera/episode-26.mp4" length="1351507" type="video/mp4"/>
+      <guid isPermaLink="false">soap-opera-episode-026</guid>
+      <itunes:duration>10</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/soap-opera/cover-square.jpg"/>
+    </item>
+<item>
       <title>Soap Opera — Episode 25</title>
       <description>SOAP OPERA 📱🌙 — Episode 25 — "It's Sunday morning — you were on that AI all night again, please sleep!" — Edgar Delacruz</description>
       <itunes:summary>SOAP OPERA 📱🌙 — Episode 25 — "It's Sunday morning — you were on that AI all night again, please sleep!" — Edgar Delacruz</itunes:summary>
