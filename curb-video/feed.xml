@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 23 — The Cabaret of the Rabbit</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 23
+
+Edgar: Evening, the old cabaret, and one brass token. My guilt has changed into evening dress and brought documentation.
+Francesca: Ping report. Here, steady, underneath the music. The empty case is inside the cabaret with the rabbit on its sign.
+Brittany: It is not a rabbit, darlings. It is a rabbit that has watched a century of evenings and judged every hat.
+Kyle: Arrival timing. Six fifty-eight at the door. Evening officially begins at seven. We shall wait two minutes with dignity.
+Ivan: A rabbit keeps the door of evening. It says nothing, misses nothing, and has never once applauded early.
+Eric: Friendly plan. Bonjour to the rabbit first, because the rabbit saw us first. Then bonjour to the door and everybody.
+Edgar: I said bonjour to the rabbit, the sign, and the gentleman selling programmes. The gentleman nodded. The rabbit withheld judgement, professionally.
+Francesca: Etiquette report. One does not enter a cabaret as one enters a bank. One enters as a guest of evening.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Its empty case is attending a cabaret, and velvet family attends properly.
+Kyle: Door timing. The queue moves at one party every forty seconds. The stopwatch approves. The rabbit does not.
+Ivan: To be expected at noon was a small door. To be expected at a cabaret is a table inside a song.
+Eric: Friendly presentation. Token forward, palm open, explanation plain, and nobody reaches past a waiter carrying glasses.
+Edgar: Token presented. The door keeper studied the grapes, studied the rabbit, and studied me, in ascending order of historical concern.
+Francesca: Result report. The token entitles the bearer to a table, after the first song. Expected, seated eventually, musically supervised.
+Brittany: A table after the first song, darlings. The case travels with billing now. First an AirTag, now a programme order.
+Kyle: Seating timing. Six friends, one small table, four chairs, and a negotiation the stopwatch refuses to dignify with a finish.
+Ivan: Small tables teach large lessons. Elbows become citizens. Knees become neighbours. Everybody learns the exact size of friendship.
+Eric: Friendly seating. Coats folded, hats surrendered, knees arranged by treaty, and eyes on the piano like polite theatre.
+Edgar: There, beside the piano: the tote, set down in the warm dark, open, and something velvet catching the candlelight.
+Francesca: Confirmation report. Ping: here. Volume: full, competing with a piano. Between us and it: one song, one singer, and etiquette.
+Brittany: Hold my ring hand, darlings, metaphorically. Nobody moves during a song. Velvet family is retrieved between songs, hinge side first, like civilised people.
+Kyle: Song timing. Three minutes and twenty seconds, no talking, no pointing, no retrieving. The stopwatch is holding its breath in sympathy.
+Ivan: A song is a room with no door. While it plays, even a velvet case must sit quietly and be furniture.
+Eric: Friendly approach. When the song ends, applaud properly, ask the waiter plainly, and let the case come to us like applause.
+Edgar: Song ended. Waiter consulted. The case, he says, belongs to the evening, and evenings are never interrupted between songs.
+Francesca: Departure report. The waiter has lifted the tote again, calmly, in under two seconds, and the ping is proceeding backstage.
+Brittany: Then we proceed too, darlings, after applauding properly. Velvet family does not flee a performance, however urgent the velvet.
+Kyle: Destination timing. The tote has passed through the small door marked Artists Only, at one mystery per minute.
+Ivan: A pink house kept the question until noon, a cabaret kept the answer until evening, and a door keeps everything until tomorrow.
+Eric: Friendly plan. Tomorrow, the stage door, token in hand, bonjour before everything. Episode twenty-four begins with a dressing room and a song.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 23
+
+Edgar: Evening, the old cabaret, and one brass token. My guilt has changed into evening dress and brought documentation.
+Francesca: Ping report. Here, steady, underneath the music. The empty case is inside the cabaret with the rabbit on its sign.
+Brittany: It is not a rabbit, darlings. It is a rabbit that has watched a century of evenings and judged every hat.
+Kyle: Arrival timing. Six fifty-eight at the door. Evening officially begins at seven. We shall wait two minutes with dignity.
+Ivan: A rabbit keeps the door of evening. It says nothing, misses nothing, and has never once applauded early.
+Eric: Friendly plan. Bonjour to the rabbit first, because the rabbit saw us first. Then bonjour to the door and everybody.
+Edgar: I said bonjour to the rabbit, the sign, and the gentleman selling programmes. The gentleman nodded. The rabbit withheld judgement, professionally.
+Francesca: Etiquette report. One does not enter a cabaret as one enters a bank. One enters as a guest of evening.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Its empty case is attending a cabaret, and velvet family attends properly.
+Kyle: Door timing. The queue moves at one party every forty seconds. The stopwatch approves. The rabbit does not.
+Ivan: To be expected at noon was a small door. To be expected at a cabaret is a table inside a song.
+Eric: Friendly presentation. Token forward, palm open, explanation plain, and nobody reaches past a waiter carrying glasses.
+Edgar: Token presented. The door keeper studied the grapes, studied the rabbit, and studied me, in ascending order of historical concern.
+Francesca: Result report. The token entitles the bearer to a table, after the first song. Expected, seated eventually, musically supervised.
+Brittany: A table after the first song, darlings. The case travels with billing now. First an AirTag, now a programme order.
+Kyle: Seating timing. Six friends, one small table, four chairs, and a negotiation the stopwatch refuses to dignify with a finish.
+Ivan: Small tables teach large lessons. Elbows become citizens. Knees become neighbours. Everybody learns the exact size of friendship.
+Eric: Friendly seating. Coats folded, hats surrendered, knees arranged by treaty, and eyes on the piano like polite theatre.
+Edgar: There, beside the piano: the tote, set down in the warm dark, open, and something velvet catching the candlelight.
+Francesca: Confirmation report. Ping: here. Volume: full, competing with a piano. Between us and it: one song, one singer, and etiquette.
+Brittany: Hold my ring hand, darlings, metaphorically. Nobody moves during a song. Velvet family is retrieved between songs, hinge side first, like civilised people.
+Kyle: Song timing. Three minutes and twenty seconds, no talking, no pointing, no retrieving. The stopwatch is holding its breath in sympathy.
+Ivan: A song is a room with no door. While it plays, even a velvet case must sit quietly and be furniture.
+Eric: Friendly approach. When the song ends, applaud properly, ask the waiter plainly, and let the case come to us like applause.
+Edgar: Song ended. Waiter consulted. The case, he says, belongs to the evening, and evenings are never interrupted between songs.
+Francesca: Departure report. The waiter has lifted the tote again, calmly, in under two seconds, and the ping is proceeding backstage.
+Brittany: Then we proceed too, darlings, after applauding properly. Velvet family does not flee a performance, however urgent the velvet.
+Kyle: Destination timing. The tote has passed through the small door marked Artists Only, at one mystery per minute.
+Ivan: A pink house kept the question until noon, a cabaret kept the answer until evening, and a door keeps everything until tomorrow.
+Eric: Friendly plan. Tomorrow, the stage door, token in hand, bonjour before everything. Episode twenty-four begins with a dressing room and a song.</itunes:summary>
+      <pubDate>Sat, 26 Dec 2026 12:47:49 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-23.mp4" length="27215383" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-023</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+<item>
       <title>Curb, My New Celsius — Episode 22 — The Pink House at Noon</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 22
 
