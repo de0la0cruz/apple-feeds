@@ -23,6 +23,80 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 24 — The Stage Door</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 24
+
+Edgar: The stage door, the corridor, and my guilt in evening dress, now with stage fright.
+Francesca: Ping report. Louder at the stage door, softer in the corridor. Velvet and costumes are absorbing the evidence at different rates.
+Brittany: Backstage manners, darlings. Velvet family is retrieved politely, between acts, hinge side first, and never during a costume change.
+Kyle: Interval timing. Twelve minutes precisely. Corridor transit, forty seconds. A held breath backstage may last one minute, by custom.
+Ivan: A door that says Artists Only asks a plain question. What art have you brought, and what do you owe the door?
+Eric: Friendly plan. Bonjour to the stage door keeper before anything. Then we sign nothing, touch nothing, and stand exactly where we are told.
+Edgar: Bonjour given, hands visible, conscience in evening dress. The keeper studied the token, then me.
+Francesca: Etiquette report. The token, presented backstage, entitles the bearer to be expected in the corridor. Expected again. We are furniture with appointments.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Its empty case is somewhere beyond that mirror with the bulbs, being theatrical.
+Kyle: Corridor timing. The keeper has placed us by the wall, out of the costume route. We are officially scenery that breathes quietly.
+Ivan: To wait in a corridor is to be between two doors and one decision. Theatre understands. Life merely pretends.
+Eric: Friendly stillness. Nobody leans on a rail, nobody hums along, and nobody asks the warm-up voice behind the door for an encore.
+Edgar: A singer is warming up behind that door, and every note makes my stage fright feel underdressed.
+Francesca: Volume report. The ping is muffled now, wrapped in velvet and an Act Two costume belonging to somebody else. Signal strength, theatrical. Certainty, reduced.
+Brittany: There. On the costume rail, darlings, beside the mirror ringed with bulbs. The tote. And inside it, velvet, catching the light like a small curtain.
+Kyle: Retrieval timing. The interval ends in four minutes. A retrieval attempted during a costume change is forbidden, timed, and frankly unwise.
+Ivan: A case on a rail is luggage with ambitions. It waits for a hand, a cue, and a door that opens at the proper moment.
+Eric: Friendly protocol. Knock once on the dressing room door, wait, and state our business to the woodwork if nobody answers.
+Edgar: I knocked once. Once only. My guilt wanted to knock twice. I declined on its behalf.
+Francesca: Response report. No answer from the dressing room. A dresser, however, has lifted the tote, in under two seconds, calmly.
+Brittany: The dresser is carrying velvet family onward, darlings, past the mirror, past the rail, towards the stairs that descend. Hinge side first, at least.
+Kyle: Descent timing. Twelve steps to the cellar door. The stopwatch approves of stairs.
+Ivan: Every cabaret keeps a cellar the way every evening keeps a secret. Below the songs, the bottles and the velvet keep counsel.
+Eric: Friendly pursuit. We follow at a polite distance, bonjour ready, token ready, and absolutely no running in a corridor full of costumes.
+Edgar: The cellar door has a small brass sign, and the ping is coming up the stairs like a rumour that has learned music.
+Francesca: Final report. The case rests tonight in the cabaret cellar, beside the vineyard crates. The keeper will expect us at the cellar door tomorrow.
+Brittany: Velvet family sleeps among the bottles, darlings, Retrieval tomorrow, with backstage manners and daylight.
+Kyle: Closing timing. Interval over, corridor cleared, breath released at one minute precisely. The stopwatch declares the evening well behaved.
+Ivan: A door kept the case, a corridor kept us, and a cellar keeps the answer. Paris files everything under theatre.
+Eric: Friendly plan. Tomorrow, the cellar door, token in hand, bonjour before everything. Episode twenty-five begins below the songs.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 24
+
+Edgar: The stage door, the corridor, and my guilt in evening dress, now with stage fright.
+Francesca: Ping report. Louder at the stage door, softer in the corridor. Velvet and costumes are absorbing the evidence at different rates.
+Brittany: Backstage manners, darlings. Velvet family is retrieved politely, between acts, hinge side first, and never during a costume change.
+Kyle: Interval timing. Twelve minutes precisely. Corridor transit, forty seconds. A held breath backstage may last one minute, by custom.
+Ivan: A door that says Artists Only asks a plain question. What art have you brought, and what do you owe the door?
+Eric: Friendly plan. Bonjour to the stage door keeper before anything. Then we sign nothing, touch nothing, and stand exactly where we are told.
+Edgar: Bonjour given, hands visible, conscience in evening dress. The keeper studied the token, then me.
+Francesca: Etiquette report. The token, presented backstage, entitles the bearer to be expected in the corridor. Expected again. We are furniture with appointments.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Its empty case is somewhere beyond that mirror with the bulbs, being theatrical.
+Kyle: Corridor timing. The keeper has placed us by the wall, out of the costume route. We are officially scenery that breathes quietly.
+Ivan: To wait in a corridor is to be between two doors and one decision. Theatre understands. Life merely pretends.
+Eric: Friendly stillness. Nobody leans on a rail, nobody hums along, and nobody asks the warm-up voice behind the door for an encore.
+Edgar: A singer is warming up behind that door, and every note makes my stage fright feel underdressed.
+Francesca: Volume report. The ping is muffled now, wrapped in velvet and an Act Two costume belonging to somebody else. Signal strength, theatrical. Certainty, reduced.
+Brittany: There. On the costume rail, darlings, beside the mirror ringed with bulbs. The tote. And inside it, velvet, catching the light like a small curtain.
+Kyle: Retrieval timing. The interval ends in four minutes. A retrieval attempted during a costume change is forbidden, timed, and frankly unwise.
+Ivan: A case on a rail is luggage with ambitions. It waits for a hand, a cue, and a door that opens at the proper moment.
+Eric: Friendly protocol. Knock once on the dressing room door, wait, and state our business to the woodwork if nobody answers.
+Edgar: I knocked once. Once only. My guilt wanted to knock twice. I declined on its behalf.
+Francesca: Response report. No answer from the dressing room. A dresser, however, has lifted the tote, in under two seconds, calmly.
+Brittany: The dresser is carrying velvet family onward, darlings, past the mirror, past the rail, towards the stairs that descend. Hinge side first, at least.
+Kyle: Descent timing. Twelve steps to the cellar door. The stopwatch approves of stairs.
+Ivan: Every cabaret keeps a cellar the way every evening keeps a secret. Below the songs, the bottles and the velvet keep counsel.
+Eric: Friendly pursuit. We follow at a polite distance, bonjour ready, token ready, and absolutely no running in a corridor full of costumes.
+Edgar: The cellar door has a small brass sign, and the ping is coming up the stairs like a rumour that has learned music.
+Francesca: Final report. The case rests tonight in the cabaret cellar, beside the vineyard crates. The keeper will expect us at the cellar door tomorrow.
+Brittany: Velvet family sleeps among the bottles, darlings, Retrieval tomorrow, with backstage manners and daylight.
+Kyle: Closing timing. Interval over, corridor cleared, breath released at one minute precisely. The stopwatch declares the evening well behaved.
+Ivan: A door kept the case, a corridor kept us, and a cellar keeps the answer. Paris files everything under theatre.
+Eric: Friendly plan. Tomorrow, the cellar door, token in hand, bonjour before everything. Episode twenty-five begins below the songs.</itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 12:10:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-24.mp4" length="28724337" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-024</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://de0la0cruz.github.io/apple-feeds/curb-video/cover-square.jpg"/>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 23 — The Cabaret of the Rabbit</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 23
 
