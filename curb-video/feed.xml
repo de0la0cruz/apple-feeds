@@ -23,6 +23,79 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 26 — The Wine Shop</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 26
+
+Edgar: The delivery cart, one street, and my guilt in procession, following at a pace that pretends, with ceremony, that it is not a pursuit at all.
+Francesca: Ping report. Steady ahead, turning right at the corner, slowing for a crate. Velvet travels best at walking pace, and it dislikes every corner equally.
+Brittany: Escort manners, darlings. We follow behind the cart, never beside the bottles, and we smile as if this were shopping.
+Kyle: Pursuit timing. One street, four minutes, two stops for traffic. The cart has never once consulted my stopwatch, and the discourtesy has been formally noted twice.
+Ivan: A cart of wine is a library on wheels. Every bottle a chapter, every crate a shelf that complains.
+Eric: Friendly plan. We keep a respectful distance, we let the hand unload first, and we bonjour before everything on arrival.
+Edgar: The wine shop, green paint, gold patience in the window. My guilt removed its hat without being asked.
+Francesca: Arrival report. The cart is at the door, the hand is unloading, and the ping is pointing indoors, politely.
+Brittany: There, darlings. At the counter, beside the till. Velvet family, in plain sight, catching the lamplight like a small, patient, silent stage.
+Kyle: Counter timing. The case arrived six minutes ago and has waited better than any of us. Velvet keeps appointments.
+Ivan: A case beside a till is a guest beside a throne. It will be announced when the court is ready.
+Eric: Friendly restraint. Nobody reaches across the counter, nobody touches a bottle by the neck, and nobody whispers prices.
+Edgar: Bonjour given to the shopkeeper, hands visible, conscience aired. He nodded once, as a man nods at weather he expected.
+Francesca: Etiquette report. The shopkeeper will finish the label story first. A label story interrupted is a vintage insulted.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Only its empty case is visiting the counter, without permission.
+Kyle: Label timing. The story has lasted three minutes and covered two harvests. The case waits. The stopwatch respects good years.
+Ivan: Every label is a biography that learned brevity. The case, being velvet, has a biography written entirely in travel.
+Eric: Friendly protocol. We state our business in order. The case, the ring, the grandmother, and then we stand back.
+Edgar: I stated everything beautifully. The shopkeeper listened beautifully. Then he opened the delivery ledger, and the room changed temperature.
+Francesca: Ledger report. The case is entered in the delivery ledger, under a name none of us recognises. The same alias.
+Brittany: Entered under another name again, darlings. Velvet family has a signature in this city and it is not ours.
+Kyle: Signature timing. The entry was made at dawn, in blue ink, in eleven seconds. Somebody signed for velvet very efficiently.
+Ivan: A name in a ledger is a door with handwriting. We have knocked politely. The door is reading us first.
+Eric: Friendly question. We ask who the name belongs to, quietly, and we do not lean on the counter while asking.
+Edgar: The shopkeeper turned the ledger towards us, one finger on the line. Read it yourselves, he said. We read. Silence.
+Francesca: Response report. The name is written clearly, spelt carefully, and known to nobody standing here in this shop.
+Brittany: A stranger has signed for my velvet, darlings, in two ledgers, in one morning. That is not delivery. That is theatre.
+Kyle: Release timing. The shopkeeper may release the case only to the name in the ledger. That name is expected here at noon.
+Ivan: Then we wait for a name to become a person. Paris loves that trick. It performs it with doors daily.
+Eric: Friendly plan. We return before noon for the tasting, bonjour before everything. Episode twenty-seven begins when the name arrives.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 26
+
+Edgar: The delivery cart, one street, and my guilt in procession, following at a pace that pretends, with ceremony, that it is not a pursuit at all.
+Francesca: Ping report. Steady ahead, turning right at the corner, slowing for a crate. Velvet travels best at walking pace, and it dislikes every corner equally.
+Brittany: Escort manners, darlings. We follow behind the cart, never beside the bottles, and we smile as if this were shopping.
+Kyle: Pursuit timing. One street, four minutes, two stops for traffic. The cart has never once consulted my stopwatch, and the discourtesy has been formally noted twice.
+Ivan: A cart of wine is a library on wheels. Every bottle a chapter, every crate a shelf that complains.
+Eric: Friendly plan. We keep a respectful distance, we let the hand unload first, and we bonjour before everything on arrival.
+Edgar: The wine shop, green paint, gold patience in the window. My guilt removed its hat without being asked.
+Francesca: Arrival report. The cart is at the door, the hand is unloading, and the ping is pointing indoors, politely.
+Brittany: There, darlings. At the counter, beside the till. Velvet family, in plain sight, catching the lamplight like a small, patient, silent stage.
+Kyle: Counter timing. The case arrived six minutes ago and has waited better than any of us. Velvet keeps appointments.
+Ivan: A case beside a till is a guest beside a throne. It will be announced when the court is ready.
+Eric: Friendly restraint. Nobody reaches across the counter, nobody touches a bottle by the neck, and nobody whispers prices.
+Edgar: Bonjour given to the shopkeeper, hands visible, conscience aired. He nodded once, as a man nods at weather he expected.
+Francesca: Etiquette report. The shopkeeper will finish the label story first. A label story interrupted is a vintage insulted.
+Brittany: My ring is home on my hand, darlings, safe and sparkling. Only its empty case is visiting the counter, without permission.
+Kyle: Label timing. The story has lasted three minutes and covered two harvests. The case waits. The stopwatch respects good years.
+Ivan: Every label is a biography that learned brevity. The case, being velvet, has a biography written entirely in travel.
+Eric: Friendly protocol. We state our business in order. The case, the ring, the grandmother, and then we stand back.
+Edgar: I stated everything beautifully. The shopkeeper listened beautifully. Then he opened the delivery ledger, and the room changed temperature.
+Francesca: Ledger report. The case is entered in the delivery ledger, under a name none of us recognises. The same alias.
+Brittany: Entered under another name again, darlings. Velvet family has a signature in this city and it is not ours.
+Kyle: Signature timing. The entry was made at dawn, in blue ink, in eleven seconds. Somebody signed for velvet very efficiently.
+Ivan: A name in a ledger is a door with handwriting. We have knocked politely. The door is reading us first.
+Eric: Friendly question. We ask who the name belongs to, quietly, and we do not lean on the counter while asking.
+Edgar: The shopkeeper turned the ledger towards us, one finger on the line. Read it yourselves, he said. We read. Silence.
+Francesca: Response report. The name is written clearly, spelt carefully, and known to nobody standing here in this shop.
+Brittany: A stranger has signed for my velvet, darlings, in two ledgers, in one morning. That is not delivery. That is theatre.
+Kyle: Release timing. The shopkeeper may release the case only to the name in the ledger. That name is expected here at noon.
+Ivan: Then we wait for a name to become a person. Paris loves that trick. It performs it with doors daily.
+Eric: Friendly plan. We return before noon for the tasting, bonjour before everything. Episode twenty-seven begins when the name arrives.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 14:35:00 +0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-26.mp4" length="34846192" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-026</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 25 — The Cellar Door</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 25
 
