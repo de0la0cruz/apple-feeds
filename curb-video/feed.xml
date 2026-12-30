@@ -23,6 +23,89 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+      <title>Curb, My New Celsius — Episode 27 — The Name in the Ledger</title>
+      <description>Curb, My New Celsius ☕🇫🇷 — Episode 27
+
+Curb, My New Celsius
+Season 1: The Ring. Episode 27: "The Name in the Ledger"
+Flavour: observational comedy of manners (Curb Your Enthusiasm / Seinfeld register), warm underneath.
+Scene: Morning in the wine shop, Paris. The friends return before noon for the tasting, as agreed, and wait for the name in the delivery ledger to arrive in person. The ring is home on Brittany's hand throughout. Act III continues.
+
+Edgar: Eleven o clock, the wine shop, and my guilt in the front row, early and pretending that early is innocence.
+Francesca: Arrival report. We are fifty seven minutes early, and the ping is asleep beside the till.
+Brittany: Early manners, darlings. One does not knock before opening. One becomes part of the street furniture and looks ornamental.
+Kyle: Early timing. Fifty seven minutes is not punctual. It is a siege with good tailoring.
+Ivan: To arrive early is to read the prologue aloud. Paris prefers the appointed page.
+Eric: Friendly plan. We bonjour through the glass, we wait without pressing noses to the window.
+Edgar: The door opens at last. Bonjour given, hands visible, conscience aired. He looked at the clock, then at us, then at the clock.
+Francesca: Etiquette report. The tasting begins when the shopkeeper declares it. A tasting declared by guests is drinking with witnesses.
+Brittany: The case, darlings, still at the counter, catching the morning like a small velvet cathedral. My ring stays home on my hand.
+Kyle: Tasting timing. Six glasses, one table, forty one minutes until noon. The case can outwait a tasting.
+Ivan: A tasting table is a parliament of glasses. Every bottle speaks in turn. Nobody interrupts a vintage.
+Eric: Friendly protocol. Glasses by the stem, never by the bowl, elbows retired, and nobody reaches across the counter, ever.
+Edgar: First pour. I held the glass correctly. The shopkeeper nodded, once, at the stem, not at me.
+Francesca: Tasting report. Swirl gently, observe gravely, and never announce fruit with confidence. Confidence about fruit ends friendships.
+Brittany: Spitting, darlings. A lady may spit into the silver vessel, provided she calls it tasting and not theatre. I shall swallow, elegantly, in protest.
+Kyle: Spitting timing. The vessel has received four contributions and one apology. The stopwatch declined to judge.
+Ivan: Every wine is a biography that learned patience. This one was educated by weather.
+Eric: Friendly reminder. Small sips, water between, and the ledger stays closed until noon. House rules are house rules.
+Edgar: Eleven forty. My guilt has tasted three wines. The door has opened twice. Neither opening was a name.
+Francesca: Door report. A baker, a widow with opinions, and a man delivering string. The name remains entirely theoretical.
+Brittany: A name should arrive like a bride, darlings, slightly late and impossible to ignore. This one is merely late.
+Kyle: Noon timing. Twelve minutes remain. Six glasses stand empty in formation. Anticipation has exceeded every regulation.
+Ivan: A ledger name is a guest expected so long that expectation has set a place for him.
+Eric: Friendly positions. We stand back from the counter and let the name enter under its own power.
+Edgar: The clock above the counter gathered itself like a tenor. Twelve o clock arrived, and the shop bell answered.
+Francesca: Arrival report, final. The door opened on the stroke, and a gentleman in a long coat removed his hat to the room.
+Brittany: He walked to the counter, darlings, past every bottle without touching one, and the shopkeeper straightened.
+Kyle: Introduction timing. He gave his name in four seconds flat, the way names are given in ledgers and courtrooms.
+Ivan: Theodore Marchand, he said, and the ledger believed him before we did. A name has become a person.
+Eric: Friendly complication. The shopkeeper confirms the name and explains the custom. A named collector signs in full and finishes the tasting first. The case is his by name and ours by devotion, and nobody touches it until the tasting ends. Episode twenty eight begins at this counter.</description>
+      <itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 27
+
+Curb, My New Celsius
+Season 1: The Ring. Episode 27: "The Name in the Ledger"
+Flavour: observational comedy of manners (Curb Your Enthusiasm / Seinfeld register), warm underneath.
+Scene: Morning in the wine shop, Paris. The friends return before noon for the tasting, as agreed, and wait for the name in the delivery ledger to arrive in person. The ring is home on Brittany's hand throughout. Act III continues.
+
+Edgar: Eleven o clock, the wine shop, and my guilt in the front row, early and pretending that early is innocence.
+Francesca: Arrival report. We are fifty seven minutes early, and the ping is asleep beside the till.
+Brittany: Early manners, darlings. One does not knock before opening. One becomes part of the street furniture and looks ornamental.
+Kyle: Early timing. Fifty seven minutes is not punctual. It is a siege with good tailoring.
+Ivan: To arrive early is to read the prologue aloud. Paris prefers the appointed page.
+Eric: Friendly plan. We bonjour through the glass, we wait without pressing noses to the window.
+Edgar: The door opens at last. Bonjour given, hands visible, conscience aired. He looked at the clock, then at us, then at the clock.
+Francesca: Etiquette report. The tasting begins when the shopkeeper declares it. A tasting declared by guests is drinking with witnesses.
+Brittany: The case, darlings, still at the counter, catching the morning like a small velvet cathedral. My ring stays home on my hand.
+Kyle: Tasting timing. Six glasses, one table, forty one minutes until noon. The case can outwait a tasting.
+Ivan: A tasting table is a parliament of glasses. Every bottle speaks in turn. Nobody interrupts a vintage.
+Eric: Friendly protocol. Glasses by the stem, never by the bowl, elbows retired, and nobody reaches across the counter, ever.
+Edgar: First pour. I held the glass correctly. The shopkeeper nodded, once, at the stem, not at me.
+Francesca: Tasting report. Swirl gently, observe gravely, and never announce fruit with confidence. Confidence about fruit ends friendships.
+Brittany: Spitting, darlings. A lady may spit into the silver vessel, provided she calls it tasting and not theatre. I shall swallow, elegantly, in protest.
+Kyle: Spitting timing. The vessel has received four contributions and one apology. The stopwatch declined to judge.
+Ivan: Every wine is a biography that learned patience. This one was educated by weather.
+Eric: Friendly reminder. Small sips, water between, and the ledger stays closed until noon. House rules are house rules.
+Edgar: Eleven forty. My guilt has tasted three wines. The door has opened twice. Neither opening was a name.
+Francesca: Door report. A baker, a widow with opinions, and a man delivering string. The name remains entirely theoretical.
+Brittany: A name should arrive like a bride, darlings, slightly late and impossible to ignore. This one is merely late.
+Kyle: Noon timing. Twelve minutes remain. Six glasses stand empty in formation. Anticipation has exceeded every regulation.
+Ivan: A ledger name is a guest expected so long that expectation has set a place for him.
+Eric: Friendly positions. We stand back from the counter and let the name enter under its own power.
+Edgar: The clock above the counter gathered itself like a tenor. Twelve o clock arrived, and the shop bell answered.
+Francesca: Arrival report, final. The door opened on the stroke, and a gentleman in a long coat removed his hat to the room.
+Brittany: He walked to the counter, darlings, past every bottle without touching one, and the shopkeeper straightened.
+Kyle: Introduction timing. He gave his name in four seconds flat, the way names are given in ledgers and courtrooms.
+Ivan: Theodore Marchand, he said, and the ledger believed him before we did. A name has become a person.
+Eric: Friendly complication. The shopkeeper confirms the name and explains the custom. A named collector signs in full and finishes the tasting first. The case is his by name and ours by devotion, and nobody touches it until the tasting ends. Episode twenty eight begins at this counter.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 12:57:36 -0000</pubDate>
+      <enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-27.mp4" length="32028300" type="video/mp4"/>
+      <guid isPermaLink="false">curb-video-episode-027</guid>
+      <itunes:duration>180</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Curb, My New Celsius — Episode 26 — The Wine Shop</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 26
 
