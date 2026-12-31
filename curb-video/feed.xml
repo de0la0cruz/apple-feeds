@@ -23,6 +23,79 @@
     <itunes:explicit>false</itunes:explicit>
     <!-- VIDEO FEED (built Dec 16, 2026, Vivienne Ashby, posting + podcast lane — Edgar's restart order, Dec 16, 2026: the daily series go back on, as video and as podcasts). Episode enclosures are VIDEO files (type="video/mp4") served from this same GitHub Pages tree, built with the Dec 15, 2026 video feed tool (see edgar-as-a-person/VIDEO-FEED.md). Show artwork: cover-square.jpg, 1400x1400, center-cropped square from the Episode 12 cover frame and upscaled to Apple's minimum. Served media for Episode 12 is a feed encode (720x1280, 16,704,652 B) of the 1080x1920 master (64,847,361 B), which stays in ~/workspace/comedy-series/ as the archival file — the Git Data API deploy route rejects blobs of the master's size (a 59 MB blob was rejected Dec 15, 2026). Platform submission state (Apple Podcasts Connect / Spotify) is recorded in FEED.md in this folder; nothing is claimed ingested until a platform shows it. -->
     <item>
+<title>Curb, My New Celsius — Episode 28 — Sign in Full</title>
+<description>Curb, My New Celsius ☕🇫🇷 — Episode 28
+
+Edgar: The ledger lies open, the pen lies beside it, and the case lies within reach of everyone except permission.
+Francesca: Signing report. The rule is printed in the ledger margin in very firm handwriting. A collector signs in full, never in initials.
+Brittany: Initials, darlings, are a signature in a hurry, and this shop has never once been in a hurry about anything.
+Kyle: Signing timing. One full name, three separate words, and six witnesses pretending that watching ink is entertainment.
+Ivan: A signature is a small autobiography written in one breath. A hurried signature is a memoir with the ending missing.
+Eric: Friendly protocol. Nobody leans on the ledger, nobody coaches the pen, and nobody touches the case until the ink is dry.
+Edgar: He took the shop pen, not his own pen. Apparently a personal pen is a guest bringing cutlery to dinner.
+Francesca: Pen report. The shop pen has served this counter for forty years and has strong opinions about strangers with ballpoints.
+Brittany: He holds the pen correctly, darlings, the way one holds a glass, with respect and without squeezing.
+Kyle: Tasting timing. The signature is only half the ceremony. Four glasses remain, in order, and the order accepts no appeals.
+Ivan: Every remaining glass is a chapter the collector must read aloud with his palate. Skipping a chapter insults the author.
+Eric: Friendly reminder. Glasses by the stem, water between every glass, and the case stays put until both ceremonies end.
+Edgar: The first letter formed like a cathedral door opening. My guilt leaned forward. Francesca leaned my guilt back by the sleeve.
+Francesca: Signature report. The first name is complete and entirely unhurried. At this pace the ink will qualify for a pension.
+Brittany: The tasting continued beside the signing, darlings, one glass per completed word, and my ring hand stayed raised like a lighthouse.
+Kyle: Interval timing. Two words signed, two glasses finished, one vessel receiving contributions with the discretion of a Swiss bank.
+Ivan: He tasted the third glass as a man reads a letter from an old friend, slowly, twice, and with respect.
+Eric: Friendly ruling. The final glass comes after the final letter, never before. The shopkeeper calls that sequence sacred and non negotiable.
+Edgar: The last letter arrived. The blotter descended like a curtain. Somewhere in my chest a tiny brass band began playing.
+Francesca: Verification report. The shopkeeper compared the signature with the ledger entry, letter by letter, while six people forgot to breathe.
+Brittany: It matched, darlings. Every flourish matched. The shopkeeper nodded the nod reserved for weather forecasts that turn out correct.
+Kyle: Release timing. One signature, four glasses, eleven held breaths, and one case released without a single regulation broken.
+Ivan: A case released properly is a story allowed to close its cover gently, rather than being slammed by impatient hands.
+Eric: Friendly handover. Theodore received the case, crossed the shop in four calm steps, and placed it in the hands of Brittany.
+Edgar: The case is ours. After cellars and counters and ledgers, the velvet case is finally sitting in the hands of Brittany.
+Francesca: Opening report. The clasp opened cleanly. The case is empty, exactly as a case without a ring ought to be.
+Brittany: Empty, darlings, and beautiful, and home at last, except for one very rude detail that I can hear near the door.
+Kyle: Ping timing. The sound is not coming from the case in her hands. The sound is coming from the doorway, behind us.
+Ivan: The tag was never in the case at all. It travels separately, like a rumour that prefers its own carriage.
+Eric: Friendly pursuit. Theodore put on his hat, smiled at the sound, and stepped into the street. The case is ours, the ping travels with him, and episode twenty nine follows the tag.</description>
+<itunes:summary>Curb, My New Celsius ☕🇫🇷 — Episode 28
+
+Edgar: The ledger lies open, the pen lies beside it, and the case lies within reach of everyone except permission.
+Francesca: Signing report. The rule is printed in the ledger margin in very firm handwriting. A collector signs in full, never in initials.
+Brittany: Initials, darlings, are a signature in a hurry, and this shop has never once been in a hurry about anything.
+Kyle: Signing timing. One full name, three separate words, and six witnesses pretending that watching ink is entertainment.
+Ivan: A signature is a small autobiography written in one breath. A hurried signature is a memoir with the ending missing.
+Eric: Friendly protocol. Nobody leans on the ledger, nobody coaches the pen, and nobody touches the case until the ink is dry.
+Edgar: He took the shop pen, not his own pen. Apparently a personal pen is a guest bringing cutlery to dinner.
+Francesca: Pen report. The shop pen has served this counter for forty years and has strong opinions about strangers with ballpoints.
+Brittany: He holds the pen correctly, darlings, the way one holds a glass, with respect and without squeezing.
+Kyle: Tasting timing. The signature is only half the ceremony. Four glasses remain, in order, and the order accepts no appeals.
+Ivan: Every remaining glass is a chapter the collector must read aloud with his palate. Skipping a chapter insults the author.
+Eric: Friendly reminder. Glasses by the stem, water between every glass, and the case stays put until both ceremonies end.
+Edgar: The first letter formed like a cathedral door opening. My guilt leaned forward. Francesca leaned my guilt back by the sleeve.
+Francesca: Signature report. The first name is complete and entirely unhurried. At this pace the ink will qualify for a pension.
+Brittany: The tasting continued beside the signing, darlings, one glass per completed word, and my ring hand stayed raised like a lighthouse.
+Kyle: Interval timing. Two words signed, two glasses finished, one vessel receiving contributions with the discretion of a Swiss bank.
+Ivan: He tasted the third glass as a man reads a letter from an old friend, slowly, twice, and with respect.
+Eric: Friendly ruling. The final glass comes after the final letter, never before. The shopkeeper calls that sequence sacred and non negotiable.
+Edgar: The last letter arrived. The blotter descended like a curtain. Somewhere in my chest a tiny brass band began playing.
+Francesca: Verification report. The shopkeeper compared the signature with the ledger entry, letter by letter, while six people forgot to breathe.
+Brittany: It matched, darlings. Every flourish matched. The shopkeeper nodded the nod reserved for weather forecasts that turn out correct.
+Kyle: Release timing. One signature, four glasses, eleven held breaths, and one case released without a single regulation broken.
+Ivan: A case released properly is a story allowed to close its cover gently, rather than being slammed by impatient hands.
+Eric: Friendly handover. Theodore received the case, crossed the shop in four calm steps, and placed it in the hands of Brittany.
+Edgar: The case is ours. After cellars and counters and ledgers, the velvet case is finally sitting in the hands of Brittany.
+Francesca: Opening report. The clasp opened cleanly. The case is empty, exactly as a case without a ring ought to be.
+Brittany: Empty, darlings, and beautiful, and home at last, except for one very rude detail that I can hear near the door.
+Kyle: Ping timing. The sound is not coming from the case in her hands. The sound is coming from the doorway, behind us.
+Ivan: The tag was never in the case at all. It travels separately, like a rumour that prefers its own carriage.
+Eric: Friendly pursuit. Theodore put on his hat, smiled at the sound, and stepped into the street. The case is ours, the ping travels with him, and episode twenty nine follows the tag.</itunes:summary>
+<pubDate>Thu, 31 Dec 2026 15:01:11 -0000</pubDate>
+<enclosure url="https://de0la0cruz.github.io/apple-feeds/curb-video/episode-28.mp4" length="29981291" type="video/mp4"/>
+<guid isPermaLink="false">curb-video-episode-028</guid>
+<itunes:duration>180</itunes:duration>
+<itunes:episode>28</itunes:episode>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
       <title>Curb, My New Celsius — Episode 27 — The Name in the Ledger</title>
       <description>Curb, My New Celsius ☕🇫🇷 — Episode 27
 
